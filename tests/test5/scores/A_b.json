@@ -1,0 +1,666 @@
+[
+ {
+  "system": "altria",
+  "D": 0.3,
+  "D_evidence": "Anchor 0.30 (mostly one logic, minor variants). Smokeable (PM USA cigarettes plus Black & Mild cigars) dominates: Q3 revenue net of excise $5,441M, of which smokeable is the bulk. Oral tobacco (Copenhagen/Skoal, on!) is a variant of the same model: the same adult-nicotine consumer, the same retail trade channel, priced through the same revenue-growth-management logic, under one Altria executive team. NJOY e-vapor has no US product (barred since 31 Mar 2025) and Horizon/Ploom has no US product, so neither reaches 10% of revenue. The ABI 8.1% stake is an equity investment, not an operating logic (s2 item 10). Contract manufacturing (2,941M export sticks in 9M) is small. Peers (PMI, BAT) run the same nicotine model with larger smoke-free arms, so Altria is no more divergent than they are.",
+  "over_divergence": false,
+  "Delta": 0.35,
+  "Delta_evidence": "Anchor 0.30-0.50 (below the median peer). Live: Marlboro/discount cigarettes, cigars, MST, on!, on! PLUS (6 FDA orders 19 Dec 2025, 4 more 4 Aug 2026), export contract manufacturing (2,941M sticks), Optimize & Accelerate (~$143M of ~$175M charges), buyback, ABI/Cronos stakes. In development with resources: NJOY ACE modified product (sPMTA 30 Jul 2026), Ploom PMTA/MRTP, further on! PLUS PMTAs, the Nashville-Hopkinsville move. Against: core legacy is running off (Marlboro volume -7.2% 9M, Copenhagen -10.5%, Skoal -12.5%), NJOY ACE is running off, NJOY Daily is unverified, the PMI deal is announced only (shipments 2027), and Horizon and NJOY have no US product. Comparison from general knowledge of the peer set: PMI (IQOS, ZYN) and BAT (Vuse, Velo, glo) have several large, live smoke-free platforms in many markets, so Altria's live set is narrower than the median peer, and the rule requires a score below 0.50.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Q3 net revenues $6,132M, +1.0% YoY",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+1.0% YoY, below 20%, no reversal"
+   },
+   {
+    "n": 2,
+    "bullet": "Q3 revenues net of excise $5,441M, +3.6% YoY",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "distinct metric; +3.6% YoY"
+   },
+   {
+    "n": 3,
+    "bullet": "9M revenues net of excise $15,555M, +3.3%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "year-to-date (not annual) total including current quarter; +3.3%"
+   },
+   {
+    "n": 4,
+    "bullet": "FY2025 revenues net of excise $20,139M, -1.5%",
+    "counted": false,
+    "skip_reason": "(a) FY2025, not current quarter",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 5,
+    "bullet": "Q3 operating income $3,313M, +2.6% YoY",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "first fact +2.6% YoY"
+   },
+   {
+    "n": 6,
+    "bullet": "9M operating income $9,405M, +14.0% YoY",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+14.0% below 20%"
+   },
+   {
+    "n": 7,
+    "bullet": "FY2025 OCI margin 51.1% reported",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 8,
+    "bullet": "Q3 adjusted diluted EPS $1.52, +4.8%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+4.8% YoY"
+   },
+   {
+    "n": 9,
+    "bullet": "9M adjusted EPS $4.33, +5.1%, vs FY guide $5.66-5.74",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+5.1% YoY; on track vs guidance"
+   },
+   {
+    "n": 10,
+    "bullet": "EPS trend: Q4 2025 $1.30 flat YoY",
+    "counted": false,
+    "skip_reason": "(a) first fact is Q4 2025; Q3 item restates bullet 8 (c)",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 11,
+    "bullet": "FY2025 adjusted EPS $5.42, +4.4%",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 12,
+    "bullet": "9M operating cash flow $6,151M vs $6,019M (+2.2%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+2.2%"
+   },
+   {
+    "n": 13,
+    "bullet": "9M capex $259M vs $124M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "3",
+    "reason": "+109%, but the base ($124M) is below 1% of revenue (~$20B net of excise), so test 3 ignored; within FY capex guide $300-375M"
+   },
+   {
+    "n": 14,
+    "bullet": "30 Sep cash $2,697M vs $4,474M at 31 Dec 2025",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "comparison is vs year-end, not YoY or guidance; no qualifying comparison"
+   },
+   {
+    "n": 15,
+    "bullet": "Debt-to-EBITDA 1.9x vs target ~2.0x",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "2",
+    "reason": "self-set target ~2.0x was met at 31 Dec 2025 (2.0x) and still met; no crossing"
+   },
+   {
+    "n": 16,
+    "bullet": "Headcount ~5,900 at 31 Dec 2025",
+    "counted": false,
+    "skip_reason": "(a) dated 31 Dec 2025; no current comparable",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 17,
+    "bullet": "2026 adj EPS guidance $5.66-5.74, raised from $5.61-5.72",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "guidance raised (both ends up on 29 Oct 2026)"
+   },
+   {
+    "n": 18,
+    "bullet": "Smokeable adj OCI margin 64.5%, +0.1pt",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+0.1pt"
+   },
+   {
+    "n": 19,
+    "bullet": "Domestic cigarette volume 15,725M sticks, -2.9%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "continues decline; below 20%"
+   },
+   {
+    "n": 20,
+    "bullet": "Marlboro retail share 39.5%, -1.0pt",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "continues prior decline (FY2025 -1.2pt); <3pp"
+   },
+   {
+    "n": 21,
+    "bullet": "Industry discount retail share 34.1%, +2.0pt",
+    "counted": false,
+    "skip_reason": "(b) market total, outside boundary",
+    "class": "",
+    "test": "",
+    "reason": "environment"
+   },
+   {
+    "n": 22,
+    "bullet": "Oral adj OCI margin 66.4%, -2.8pt",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-2.8pt below 3pp; 20% of prior (~69%) not met; no reversal shown"
+   },
+   {
+    "n": 23,
+    "bullet": "Total oral cans 170.6M, -4.3%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-4.3%"
+   },
+   {
+    "n": 24,
+    "bullet": "on! cans 47.8M, +13.3%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+13.3% below 20%; continued growth (9M +7.7%)"
+   },
+   {
+    "n": 25,
+    "bullet": "Q3 duty and tax refunds added ~$124M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "one-off income item, not a launch/programme/commitment (test 1); no YoY comparison"
+   }
+  ],
+  "phi": 0.053,
+  "n_claims": 19,
+  "seals": {
+   "s1": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Sections 2 and 6: the tensions listed (Basic discount vs Marlboro share; smoke-free Vision vs no NJOY/Horizon US product; 77-78% payout) are covered by a stated priority rule: 'total portfolio approach', 'maximize profitability... while balancing Marlboro investment with smoke-free growth' (s2 item 1). Smoke-free underdelivery is an execution failure, not a conflict between commitments; dividend raise, 1.9x leverage and buyback all run together. No unresolved conflict found."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Section 9: annual incentive EPS 30%, cash flow 25%, OCI 30%, strategic 15%; PSUs 75% EPS growth; 12x CEO ownership; two clawbacks; say-on-pay >95%. These pull toward the profitability and dividend anchors. The smoke-free anchor only enters through the 15% strategic slice, and 2025 payouts (175%/152% of target) came in a year when reported EPS fell 37% and e-vapor OCI was -$2,297M. That is weak linkage, but nothing shows it harming execution, and there's no labour or partner dispute. Not 1.00 because the smoke-free anchor isn't tied to pay."
+   },
+   "s3": {
+    "low": 0.25,
+    "high": 0.5,
+    "score": 0.375,
+    "contested": true,
+    "evidence": "Section 7/5: NJOY ACE was barred on 31 Mar 2025 after the ITC found it infringed four Juul patents, leading to $873M + $285M goodwill and $970M intangibles impairments (in the last 8 quarters). This shows the NJOY platform investment rested on missing patent information. It is still not corrected: ACE is still off the market, the supplemental PMTA is pending, and 2026 guidance assumes no return. That points to 0.25. Against it, management says it has 'worked around the patent issues' (29 Oct 2026), and the original decision predates the window; if this isn't counted as a major uncorrected decision, the unhedged dependencies on FDA orders (Ploom, NJOY) and on illicit-vape enforcement (s6, guidance assumes limited enforcement) give 0.50."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Section 7: the NJOY ACE deviation surfaced Jan-Mar 2025 and is still uncorrected after more than 4 quarters, with the correction forced by Juul via the ITC. The on! PLUS halt was resolved only through an FDA order. On guidance and cost programme the corrections were timely (narrowed Jul/Oct 2026; charges raised Jan 2026). So there is at least one late, externally forced correction, but no evidence of two or more known deviations that management denies or leaves untreated."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Sections 1, 2 item 10, 4 and 10: the ABI 8.1% stake (Mancuso on its board) is explicitly treated as a financial investment; the PMI contract manufacturing deal (24 Aug 2026) and the Horizon JV are deliberate and announced with rationale. The Nashville-Hopkinsville move is explained as modernization. Drift was searched for in sections 6-7 and none was found."
+   }
+  },
+  "omega_q": 0.625,
+  "mvs_pass": true,
+  "omega_eff": 0.625,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "cash generation and shareholder returns",
+     "evidence": "9M dividends $5.3B plus buybacks $735M against calc FCF ~$5.9B; cash fell from $4,474M to $2,697M (s3 item 14, s6)."
+    },
+    {
+     "between": "reported earnings quality and guidance",
+     "evidence": "~$124M Q3 duty/tax refunds included in guidance; an analyst says smokeable earnings were roughly flat without them (s3 item 25, s6)."
+    },
+    {
+     "between": "pay outcomes and smoke-free anchor",
+     "evidence": "2025 payouts of 175%/152% of target on adjusted metrics, while e-vapor OCI was -$2,297M and reported EPS fell 37% (s9, s3 item 11, s5)."
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Smoke-free Vision / return to e-vapor",
+     "hidden_prerequisite": "FDA authorization of the NJOY ACE sPMTA and favorable outcomes in ITC 337-1460 and the Federal Circuit",
+     "evidence": "s2 items 6-7; s7; s12 undated FDA and court decisions"
+    },
+    {
+     "commitment": "Smoke-free Vision (heated tobacco)",
+     "hidden_prerequisite": "An FDA order for Ploom; Horizon has no US product",
+     "evidence": "s5, s10"
+    },
+    {
+     "commitment": "Durable regulation / e-vapor market",
+     "hidden_prerequisite": "Effective federal enforcement against illicit disposables, which guidance assumes will have limited impact",
+     "evidence": "s2 item 9, s5, s6"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "normal",
+   "value": 0.3,
+   "evidence": "s8: persistent consumer pressure, costs up ~30% since 2021, industry cigarette volume ~-5% and discount share +2.0pt. These are secular, ongoing trends. The menthol/flavored cigar bans were withdrawn (Jan 2025, unchanged), the low-nicotine proposal is unresolved, and the FDA pouch pilot granted orders. No new regulatory or market shock hit the core in the last 4 quarters, so this is ordinary competition and policy change, not turbulent."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Not 1.25: shareholder returns ($5.3B dividends + $735M buybacks in 9M) exceed calc FCF (~$5.9B), and cash fell ~$1.8B, so slack is thin. Not 0.75: nothing is being cut for lack of capacity. The dividend was raised 4.7%, the buyback was expanded by $1B, leverage is 1.9x against a ~2.0x target, and guidance was raised twice. The NJOY deferral is legal, not a capacity problem."
+  },
+  "gamma": 0.3,
+  "theta": 0.625,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Lo",
+   "Omega": "Hi"
+  },
+  "edge_axes": [],
+  "state": "Stable Equilibrium",
+  "state_set": [
+   "Stable Equilibrium"
+  ],
+  "confidence": 0.6,
+  "hardest_judgment": "Seal 3: whether the NJOY ACE patent bar counts as a major decision within the last 8 quarters resting on missing information that is still uncorrected (0.25), or only as an unhedged FDA/legal dependency (0.50). I scored it as contested (0.375). Close second: Delta at 0.35 depends on a peer comparison from general knowledge (PMI/BAT smoke-free breadth). Also, the Q3 capex bullet (+109%) was ruled routine under the <1%-of-revenue base exclusion."
+ },
+ {
+  "system": "conedison",
+  "D": 0.2,
+  "D_evidence": "Between anchor 0.10 (one logic) and 0.30 (minor variants). Nearly all earnings come from rate-regulated utilities whose rates, allowed returns and capital programmes are set by the NY PSC (s1). CECONY electric, gas and steam and O&R all run the same cost-of-service/rate-base model with the same regulator and management. Steam is small ($66M rate request) and Con Edison Transmission was reduced by the MVP sale (Q1 2026), so neither is a distinct logic at \u226510% of revenue. Peers (Duke, Exelon, PSEG) are also regulated-utility holding companies; Con Ed has no generation or competitive arm, so it is at or below their divergence.",
+  "over_divergence": false,
+  "Delta": 0.4,
+  "Delta_evidence": "Between anchors 0.30 and 0.50 (below the median peer). Live: CECONY electric/gas/steam under the rate plan; O&R; EV fast-charging (+18%, 20 MW in 2025); >1.1 GW distribution solar; Energy Affordability Program; $2B ATM; two equity forwards. In development with resources: Propel NY (2030), $797M climate resilience, 22 substations. Excluded: regulated renewables ownership and joint procurement (announced only), the steam investment plan (awaiting approval), the NYC reliability RFI (announced), and Transmission (reduced after the MVP sale). Comparison from general knowledge of the peer set: Duke and Exelon run multi-state, multi-utility portfolios (Duke also has large generation fleets), so Con Ed's single-state T&D set is narrower than the median peer, and the rule requires a score below 0.50.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "FY2025 operating revenue $16,918M, +10.9%",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 2,
+    "bullet": "Q3 2026 revenue $4.91B, +8.4% y/y",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+8.4% YoY; no revenue guidance"
+   },
+   {
+    "n": 3,
+    "bullet": "Q1 2026 revenue $5,095M, +6.2%",
+    "counted": false,
+    "skip_reason": "(a) Q1 2026 is not the current quarter (Q3 2026)",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 4,
+    "bullet": "FY2025 operating income $2,935M, 17.3% margin",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 5,
+    "bullet": "Q1 2026 operating income $1,177M, 23.1% margin",
+    "counted": false,
+    "skip_reason": "(a) Q1 2026",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 6,
+    "bullet": "Q3 2026 operating income +20.9% y/y",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+20.9% YoY is at or above 20%"
+   },
+   {
+    "n": 7,
+    "bullet": "FY2025 adjusted EPS $5.70, +5.6%",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 8,
+    "bullet": "FY2025 GAAP net income $2,023M, +11.2%",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 9,
+    "bullet": "Q4 2025 adjusted EPS $0.89, -9.2%",
+    "counted": false,
+    "skip_reason": "(a) Q4 2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 10,
+    "bullet": "Q3 2026 adjusted EPS $2.07, +9.0%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+9.0% YoY"
+   },
+   {
+    "n": 11,
+    "bullet": "9M 2026 adjusted EPS $5.08, +5.4% (guide $6.05-6.15)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "year-to-date total, not annual; +5.4%; on track"
+   },
+   {
+    "n": 12,
+    "bullet": "9M 2026 GAAP EPS $5.44, +12.4%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+12.4% below 20% (first fact ends before the MVP gain sentence)"
+   },
+   {
+    "n": 13,
+    "bullet": "Q1 2026 operating cash flow $174M, -79%",
+    "counted": false,
+    "skip_reason": "(a) Q1 2026",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 14,
+    "bullet": "Q1 2026 utility capex $1,172M, +1.5%",
+    "counted": false,
+    "skip_reason": "(a) Q1 2026",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 15,
+    "bullet": "FY2025 capex $4,996M",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 16,
+    "bullet": "31 Mar 2026 long-term debt $25,554M",
+    "counted": false,
+    "skip_reason": "(a) Q1 balance sheet",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 17,
+    "bullet": "31 Mar 2026 commercial paper $869M",
+    "counted": false,
+    "skip_reason": "(a) Q1 balance sheet",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 18,
+    "bullet": "31 Mar 2026 cash $147M",
+    "counted": false,
+    "skip_reason": "(a) Q1 balance sheet",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 19,
+    "bullet": "Headcount change not retrieved",
+    "counted": false,
+    "skip_reason": "(a) no fact",
+    "class": "",
+    "test": "",
+    "reason": "no data"
+   },
+   {
+    "n": 20,
+    "bullet": "2026 adj EPS guidance narrowed to $6.05-6.15 from $6.00-6.20",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "narrowing with unchanged $6.10 midpoint is neither a raise nor a cut; routine guidance update (the dossier itself calls it a revision, s7)"
+   },
+   {
+    "n": 21,
+    "bullet": "$6.10 midpoint implies 7.0% growth",
+    "counted": false,
+    "skip_reason": "(c) arithmetic restating bullet 20",
+    "class": "",
+    "test": "",
+    "reason": "restatement"
+   },
+   {
+    "n": 22,
+    "bullet": "Trend: Q3 2025 $1.90, Q4 2025 $0.89, ..., Q3 2026 $2.07",
+    "counted": false,
+    "skip_reason": "(c) restates counted Q3 EPS / outside-window quarters",
+    "class": "",
+    "test": "",
+    "reason": "restatement"
+   },
+   {
+    "n": 23,
+    "bullet": "Average basic shares 357.4M in 2025, +3.3%",
+    "counted": false,
+    "skip_reason": "(a) FY2025",
+    "class": "",
+    "test": "",
+    "reason": "outside window"
+   },
+   {
+    "n": 24,
+    "bullet": "Share-issuance dilution $0.14 in 9M 2026 vs $0.18 FY2025",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "9M vs full year is not a YoY or guidance comparison"
+   }
+  ],
+  "phi": 0.143,
+  "n_claims": 7,
+  "seals": {
+   "s1": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Sections 2 and 6: the three anchors (6-7% EPS growth, $38B capex, 8.6% rate-base growth) are executed together under a stated financing plan (s2 item 4: up to $3.2B debt and $1.1B equity in 2026). 2026 guidance midpoint $6.10 = 7.0% growth despite $0.14 dilution. The affordability goal (bills <6% of income) is the State's, not a Node commitment, and the rate-case cut is an environmental outcome. No unresolved conflict between the Node's own commitments is evidenced."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Section 9: CEO annual incentive is 55% adjusted EPS (2025 actual $5.70 vs $5.61 target); PSUs are 30% cumulative EPS and 50% relative TSR, with operating objectives covering clean energy and electrification. These are tied to the EPS and electrification commitments. The UWUA contract is ratified through ~2028 (92% approval); say-on-pay ~93% in each of 2022-2025. The PSC's 17 Sep 2026 affordability index will be linked to exec pay and may pull against rate-base growth, but it isn't in force yet (first filings 1 Feb 2027). Not 1.00 because the capex/rate-base anchors have no direct pay link and that new linkage is unresolved."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.75,
+    "score": 0.625,
+    "contested": true,
+    "evidence": "Sections 2 item 7, 6 and 8: the electrification load assumption is the stated growth driver, yet Q1 2026 weather-adjusted sales were -0.1% y/y. NYISO projects -1,679 MW in a heat wave; the July 2026 heat outages left 22,000 out; after-action findings weren't retrieved. That suggests a critical dependency that isn't hedged (0.50). Against that, the company publishes weather-adjusted sales and peak forecasts, models reliability needs (125-750 MW), runs an RFI and invested a record $3.9B before summer, so the dependencies are measured and acknowledged (0.75). The sources conflict."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Section 7: the ~$1.6B rate request was cut to $234M year one only after 'public and political pushback and staff scrutiny'. The reliability plan was demanded by the PSC (Dec 2025), so this correction was externally forced. The dossier notes self-correction evidence is thin and no heat-outage after-action was retrieved. Nothing shows two or more uncorrected deviations, so not 0.25."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Sections 1, 7 and 10: the MVP stake (non-utility pipeline) was sold in Q1 2026 ($358M proceeds) after 2025 impairments, tightening scope to regulated utilities. Regulated renewables ownership and joint procurement are proposed to the regulator by explicit filing. No drift found. Not 1.00 because the trigger for the MVP exit is undocumented (s7)."
+   }
+  },
+  "omega_q": 0.675,
+  "mvs_pass": true,
+  "omega_eff": 0.675,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "capex plan and per-share earnings",
+     "evidence": "Equity-funded capex diluted EPS by $0.14 in 9M 2026 and $0.18 in FY2025; there are two forward sales (7M and 6M shares) and a $2B ATM (s3, s6, s10)."
+    },
+    {
+     "between": "operating cash and investment",
+     "evidence": "Q1 2026 OCF of $174M (-79% y/y) against $1,172M utility capex; cash was $147M at 31 Mar 2026 (s3)."
+    },
+    {
+     "between": "rate requests and approved revenue",
+     "evidence": "~$1.6B requested vs $234M approved in year one (87% cut) (s5, s6)."
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "8.6% rate-base growth / 6-7% EPS growth",
+     "hidden_prerequisite": "Future PSC rate orders allowing recovery, under a new affordability index linked to exec pay",
+     "evidence": "s5 Jefferies bearish read; s8 affordability proceeding 17 Sep 2026"
+    },
+    {
+     "commitment": "Electrification-led load growth",
+     "hidden_prerequisite": "Actual electrification demand showing up; weather-adjusted sales were -0.1% in Q1 2026",
+     "evidence": "s2 item 7, s6"
+    },
+    {
+     "commitment": "Reliability through 2030",
+     "hidden_prerequisite": "Adequate NYC supply resources (NYISO -1,679 MW heat-wave margin; 125-750 MW need)",
+     "evidence": "s8, s10 RFI"
+    },
+    {
+     "commitment": "$38B capex financing",
+     "hidden_prerequisite": "Continued equity-market access at acceptable prices",
+     "evidence": "s2 item 4, s10 ATM and forwards"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "s5 and s8: the regulator cut the first-year electric request by 87% (22 Jan 2026), with organized political/AARP opposition. NYISO warned of NYC outages (Dec 2025) and projected -1,679 MW under a heat wave; heat outages occurred 2-3 Jul 2026. The PSC opened an affordability proceeding linking an index to exec pay (17 Sep 2026). These are major shifts in the regulatory compact and the reliability environment that affect the core. It is not a crisis: solvency and the programme aren't in question, and the 9.40% ROE plan was approved."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Not 0.75: no commitment was cut or deferred. The $38B plan, 6-7% EPS target and dividend (52nd raise) were maintained, and guidance midpoint was held at $6.10. Not 1.25: there is little internal buffer (cash $147M at 31 Mar 2026; Q1 OCF -79%), and absorbing the pressures depends on repeated equity issuance (forwards, $2B ATM) rather than slack."
+  },
+  "gamma": 0.5,
+  "theta": 0.675,
+  "rupture_flag": null,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Lo",
+   "Omega": "Hi"
+  },
+  "edge_axes": [],
+  "state": "Stable Equilibrium",
+  "state_set": [
+   "Stable Equilibrium"
+  ],
+  "confidence": 0.55,
+  "hardest_judgment": "Phi is insufficient: only 7 section-3 bullets count, because most are FY2025 or Q1 2026 (outside the Q3 2026 window), so no rupture flag (phi 0.143 shown for reference only). Inside that pool, the biggest call was classing the Nov 2026 guidance narrowing ($6.00-6.20 to $6.05-6.15, same midpoint) as routine rather than a 'raise/cut' under test 2. If other scorers count it novel, phi becomes 2/7. Second: Phi_env turbulent vs normal; with Gamma 0.50 the Omega threshold stays at 0.50 either way."
+ }
+]

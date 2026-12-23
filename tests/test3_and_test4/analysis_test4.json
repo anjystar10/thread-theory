@@ -1,0 +1,167 @@
+{
+ "apple": {
+  "D": 0.4,
+  "Delta": 0.6,
+  "phi": 0.333,
+  "n_claims": 15,
+  "seals": {
+   "s1": 0.625,
+   "s2": 0.75,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "omega_q": 0.625,
+  "omega_spread": 0.05,
+  "gamma": 0.4,
+  "gate": true,
+  "hiO": true,
+  "theta": 0.781,
+  "rupture": false,
+  "state": "Optimized Stagnation",
+  "state_set": [
+   "Optimized Stagnation"
+  ],
+  "edges": []
+ },
+ "pfizer": {
+  "D": 0.5,
+  "Delta": 0.7,
+  "phi": 0.25,
+  "n_claims": 16,
+  "seals": {
+   "s1": 0.75,
+   "s2": 0.75,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "omega_q": 0.65,
+  "omega_spread": 0.075,
+  "gamma": 0.5,
+  "gate": true,
+  "hiO": true,
+  "theta": 0.65,
+  "rupture": false,
+  "state": "Emergent",
+  "state_set": [
+   "Emergent",
+   "Optimized Stagnation"
+  ],
+  "edges": [
+   "D"
+  ]
+ },
+ "disney": {
+  "D": 0.7,
+  "Delta": 0.7,
+  "phi": 0.357,
+  "n_claims": 14,
+  "seals": {
+   "s1": 0.5,
+   "s2": 0.5,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.5
+  },
+  "omega_q": 0.5,
+  "omega_spread": 0.05,
+  "gamma": 0.24,
+  "gate": true,
+  "hiO": true,
+  "theta": 0.625,
+  "rupture": false,
+  "state": "Emergent",
+  "state_set": [
+   "Emergent",
+   "Novel Outcome"
+  ],
+  "edges": [
+   "Omega"
+  ]
+ },
+ "nike": {
+  "D": 0.3,
+  "Delta": 0.5,
+  "phi": 0.2,
+  "n_claims": 15,
+  "seals": {
+   "s1": 0.5,
+   "s2": 0.5,
+   "s3": 0.5,
+   "s4": 0.25,
+   "s5": 0.75
+  },
+  "omega_q": 0.5,
+  "omega_spread": 0.125,
+  "gamma": 0.5,
+  "gate": true,
+  "hiO": true,
+  "theta": 0.5,
+  "rupture": false,
+  "state": "Optimized Stagnation",
+  "state_set": [
+   "Baseline Decay",
+   "Entropic Dissolution",
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "edges": [
+   "Delta",
+   "Omega"
+  ]
+ },
+ "turkey": {
+  "D": 0.55,
+  "Delta": 0.7,
+  "phi": 0.2,
+  "n_claims": 10,
+  "seals": {
+   "s1": 0.25,
+   "s2": 0.5,
+   "s3": 0.5,
+   "s4": 0.25,
+   "s5": 0.5
+  },
+  "omega_q": 0.4,
+  "omega_spread": 0.025,
+  "gamma": 0.667,
+  "gate": false,
+  "hiO": false,
+  "theta": 0.3,
+  "rupture": false,
+  "state": "Novel Outcome",
+  "state_set": [
+   "Entropic Dissolution",
+   "Novel Outcome"
+  ],
+  "edges": [
+   "D"
+  ]
+ },
+ "walmart": {
+  "D": 0.6,
+  "Delta": 0.7,
+  "phi": 0.429,
+  "n_claims": 14,
+  "seals": {
+   "s1": 0.625,
+   "s2": 0.75,
+   "s3": 0.75,
+   "s4": 0.5,
+   "s5": 0.5
+  },
+  "omega_q": 0.625,
+  "omega_spread": 0.075,
+  "gamma": 0.24,
+  "gate": true,
+  "hiO": true,
+  "theta": 0.781,
+  "rupture": false,
+  "state": "Emergent",
+  "state_set": [
+   "Emergent"
+  ],
+  "edges": []
+ }
+}

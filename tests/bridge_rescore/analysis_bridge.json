@@ -1,0 +1,811 @@
+{
+ "orig:altria": {
+  "D": [
+   0.3,
+   0.3,
+   0.3
+  ],
+  "De": [
+   0.3,
+   0.35,
+   0.3
+  ],
+  "Ph": [
+   0.15,
+   0.15,
+   0.15
+  ],
+  "Om": [
+   0.55,
+   0.7,
+   0.55
+  ],
+  "states": [
+   "Baseline Decay",
+   "Stable Equilibrium",
+   "Baseline Decay"
+  ],
+  "gate": [
+   false,
+   true,
+   false
+  ],
+  "off": "Baseline Decay",
+  "set25": [
+   "Baseline Decay"
+  ],
+  "set27": [
+   "Baseline Decay",
+   "Stable Equilibrium"
+  ],
+  "mD": 0.3,
+  "mDe": 0.3,
+  "mO": 0.55,
+  "seals": {
+   "s1": 0.25,
+   "s2": 0.75,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "gamma": 0.3,
+  "env": [
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   0,
+   -1,
+   0
+  ]
+ },
+ "orig:conedison": {
+  "D": [
+   0.2,
+   0.15,
+   0.15
+  ],
+  "De": [
+   0.5,
+   0.55,
+   0.45
+  ],
+  "Ph": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Om": [
+   0.6,
+   0.7,
+   0.65
+  ],
+  "states": [
+   "Optimized Stagnation",
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Optimized Stagnation",
+  "set25": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "set27": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "mD": 0.15,
+  "mDe": 0.5,
+  "mO": 0.65,
+  "seals": {
+   "s1": 0.5,
+   "s2": 1.0,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "gamma": 0.3,
+  "env": [
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   -1,
+   -1,
+   -1
+  ]
+ },
+ "orig:rivian": {
+  "D": [
+   0.5,
+   0.55,
+   0.55
+  ],
+  "De": [
+   0.65,
+   0.7,
+   0.65
+  ],
+  "Ph": [
+   0.813,
+   0.765,
+   0.813
+  ],
+  "Om": [
+   0.6,
+   0.6,
+   0.6
+  ],
+  "states": [
+   "Novel Outcome",
+   "Novel Outcome",
+   "Emergent"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Novel Outcome",
+  "set25": [
+   "Entropic Dissolution",
+   "Novel Outcome"
+  ],
+  "set27": [
+   "Entropic Dissolution",
+   "Novel Outcome"
+  ],
+  "mD": 0.55,
+  "mDe": 0.65,
+  "mO": 0.6,
+  "seals": {
+   "s1": 0.5,
+   "s2": 0.75,
+   "s3": 0.5,
+   "s4": 0.75,
+   "s5": 0.5
+  },
+  "gamma": 0.667,
+  "env": [
+   "turbulent",
+   "turbulent",
+   "turbulent"
+  ],
+  "ah": [
+   0.75,
+   0.75,
+   1.0
+  ],
+  "s27": [
+   1,
+   0,
+   1
+  ]
+ },
+ "orig:boj": {
+  "D": [
+   0.55,
+   0.4,
+   0.55
+  ],
+  "De": [
+   0.5,
+   0.45,
+   0.5
+  ],
+  "Ph": [
+   0.182,
+   0.077,
+   0.273
+  ],
+  "Om": [
+   0.6,
+   0.6,
+   0.6
+  ],
+  "states": [
+   "Emergent",
+   "Stable Equilibrium",
+   "Emergent"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Emergent",
+  "set25": [
+   "Emergent",
+   "Latent Decay",
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "set27": [
+   "Emergent",
+   "Latent Decay",
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "mD": 0.55,
+  "mDe": 0.5,
+  "mO": 0.6,
+  "seals": {
+   "s1": 0.75,
+   "s2": 0.5,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "gamma": 0.5,
+  "env": [
+   "turbulent",
+   "turbulent",
+   "turbulent"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   0,
+   0,
+   0
+  ]
+ },
+ "orig:wbd": {
+  "D": [
+   0.6,
+   0.65,
+   0.6
+  ],
+  "De": [
+   0.45,
+   0.5,
+   0.45
+  ],
+  "Ph": [
+   0.571,
+   0.571,
+   0.571
+  ],
+  "Om": [
+   0.425,
+   0.5,
+   0.475
+  ],
+  "states": [
+   "Spark Without Fuel",
+   "Emergent",
+   "Spark Without Fuel"
+  ],
+  "gate": [
+   false,
+   true,
+   true
+  ],
+  "off": "Spark Without Fuel",
+  "set25": [
+   "Emergent",
+   "Latent Decay",
+   "Novel Outcome",
+   "Spark Without Fuel"
+  ],
+  "set27": [
+   "Emergent",
+   "Latent Decay",
+   "Novel Outcome",
+   "Spark Without Fuel"
+  ],
+  "mD": 0.6,
+  "mDe": 0.45,
+  "mO": 0.475,
+  "seals": {
+   "s1": 0.625,
+   "s2": 0.5,
+   "s3": 0.75,
+   "s4": 0.25,
+   "s5": 0.25
+  },
+  "gamma": 0.5,
+  "env": [
+   "turbulent",
+   "turbulent",
+   "turbulent"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   0,
+   0,
+   0
+  ]
+ },
+ "orig:unilever": {
+  "D": [
+   0.35,
+   0.3,
+   0.3
+  ],
+  "De": [
+   0.45,
+   0.5,
+   0.45
+  ],
+  "Ph": [
+   0.143,
+   0.143,
+   0.143
+  ],
+  "Om": [
+   0.7,
+   0.65,
+   0.75
+  ],
+  "states": [
+   "Stable Equilibrium",
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Stable Equilibrium",
+  "set25": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "set27": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "mD": 0.3,
+  "mDe": 0.45,
+  "mO": 0.7,
+  "seals": {
+   "s1": 0.75,
+   "s2": 0.75,
+   "s3": 0.75,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "gamma": 0.24,
+  "env": [
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "ah": [
+   1.25,
+   1.25,
+   1.25
+  ],
+  "s27": [
+   -1,
+   -1,
+   -1
+  ]
+ },
+ "fable:altria": {
+  "D": [
+   0.3,
+   0.3,
+   0.3
+  ],
+  "De": [
+   0.35,
+   0.35,
+   0.35
+  ],
+  "Ph": [
+   0.158,
+   0.111,
+   0.15
+  ],
+  "Om": [
+   0.65,
+   0.6,
+   0.65
+  ],
+  "states": [
+   "Stable Equilibrium",
+   "Stable Equilibrium",
+   "Stable Equilibrium"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Stable Equilibrium",
+  "set25": [
+   "Stable Equilibrium"
+  ],
+  "set27": [
+   "Stable Equilibrium"
+  ],
+  "mD": 0.3,
+  "mDe": 0.35,
+  "mO": 0.65,
+  "seals": {
+   "s1": 0.5,
+   "s2": 1.0,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "gamma": 0.3,
+  "env": [
+   "normal",
+   "normal",
+   "turbulent"
+  ],
+  "ah": [
+   1.0,
+   1.25,
+   1.0
+  ],
+  "s27": [
+   -1,
+   -1,
+   -1
+  ]
+ },
+ "fable:conedison": {
+  "D": [
+   0.2,
+   0.25,
+   0.2
+  ],
+  "De": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "Ph": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Om": [
+   0.75,
+   0.75,
+   0.75
+  ],
+  "states": [
+   "Optimized Stagnation",
+   "Optimized Stagnation",
+   "Optimized Stagnation"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Optimized Stagnation",
+  "set25": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "set27": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "mD": 0.2,
+  "mDe": 0.5,
+  "mO": 0.75,
+  "seals": {
+   "s1": 0.75,
+   "s2": 1.0,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 1.0
+  },
+  "gamma": 0.3,
+  "env": [
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   -1,
+   -1,
+   -1
+  ]
+ },
+ "fable:rivian": {
+  "D": [
+   0.55,
+   0.55,
+   0.55
+  ],
+  "De": [
+   0.65,
+   0.7,
+   0.65
+  ],
+  "Ph": [
+   0.813,
+   0.8,
+   0.813
+  ],
+  "Om": [
+   0.6,
+   0.6,
+   0.6
+  ],
+  "states": [
+   "Emergent",
+   "Emergent",
+   "Emergent"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Emergent",
+  "set25": [
+   "Emergent",
+   "Optimized Stagnation"
+  ],
+  "set27": [
+   "Emergent",
+   "Optimized Stagnation"
+  ],
+  "mD": 0.55,
+  "mDe": 0.65,
+  "mO": 0.6,
+  "seals": {
+   "s1": 0.5,
+   "s2": 0.75,
+   "s3": 0.5,
+   "s4": 0.75,
+   "s5": 0.5
+  },
+  "gamma": 0.5,
+  "env": [
+   "turbulent",
+   "turbulent",
+   "turbulent"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "fable:boj": {
+  "D": [
+   0.6,
+   0.65,
+   0.6
+  ],
+  "De": [
+   0.55,
+   0.55,
+   0.6
+  ],
+  "Ph": [
+   0.273,
+   0.182,
+   0.231
+  ],
+  "Om": [
+   0.575,
+   0.625,
+   0.625
+  ],
+  "states": [
+   "Emergent",
+   "Emergent",
+   "Emergent"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Emergent",
+  "set25": [
+   "Emergent",
+   "Latent Decay"
+  ],
+  "set27": [
+   "Emergent",
+   "Latent Decay"
+  ],
+  "mD": 0.6,
+  "mDe": 0.55,
+  "mO": 0.625,
+  "seals": {
+   "s1": 0.75,
+   "s2": 0.625,
+   "s3": 0.5,
+   "s4": 0.5,
+   "s5": 0.75
+  },
+  "gamma": 0.5,
+  "env": [
+   "turbulent",
+   "turbulent",
+   "turbulent"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   0,
+   0,
+   0
+  ]
+ },
+ "fable:wbd": {
+  "D": [
+   0.6,
+   0.55,
+   0.55
+  ],
+  "De": [
+   0.4,
+   0.4,
+   0.45
+  ],
+  "Ph": [
+   0.571,
+   0.538,
+   0.571
+  ],
+  "Om": [
+   0.4,
+   0.45,
+   0.375
+  ],
+  "states": [
+   "Spark Without Fuel",
+   "Spark Without Fuel",
+   "Spark Without Fuel"
+  ],
+  "gate": [
+   true,
+   true,
+   false
+  ],
+  "off": "Spark Without Fuel",
+  "set25": [
+   "Baseline Decay",
+   "Spark Without Fuel"
+  ],
+  "set27": [
+   "Baseline Decay",
+   "Spark Without Fuel"
+  ],
+  "mD": 0.55,
+  "mDe": 0.4,
+  "mO": 0.4,
+  "seals": {
+   "s1": 0.5,
+   "s2": 0.5,
+   "s3": 0.5,
+   "s4": 0.25,
+   "s5": 0.25
+  },
+  "gamma": 0.5,
+  "env": [
+   "turbulent",
+   "turbulent",
+   "turbulent"
+  ],
+  "ah": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "s27": [
+   1,
+   -1,
+   0
+  ]
+ },
+ "fable:unilever": {
+  "D": [
+   0.4,
+   0.4,
+   0.4
+  ],
+  "De": [
+   0.5,
+   0.55,
+   0.5
+  ],
+  "Ph": [
+   null,
+   null,
+   null
+  ],
+  "Om": [
+   0.75,
+   0.8,
+   0.8
+  ],
+  "states": [
+   "Optimized Stagnation",
+   "Optimized Stagnation",
+   "Optimized Stagnation"
+  ],
+  "gate": [
+   true,
+   true,
+   true
+  ],
+  "off": "Optimized Stagnation",
+  "set25": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "set27": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "mD": 0.4,
+  "mDe": 0.5,
+  "mO": 0.75,
+  "seals": {
+   "s1": 0.75,
+   "s2": 0.75,
+   "s3": 0.75,
+   "s4": 0.75,
+   "s5": 0.75
+  },
+  "gamma": 0.24,
+  "env": [
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "ah": [
+   1.25,
+   1.25,
+   1.25
+  ],
+  "s27": [
+   -1,
+   -1,
+   -1
+  ]
+ }
+}

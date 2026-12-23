@@ -1,0 +1,2003 @@
+[
+ {
+  "system": "altria",
+  "D": 0.3,
+  "D_evidence": "Cigarettes, oral tobacco and NJOY e-vapor all serve US adult nicotine users under one model; oral OCI is $434M of $3,399M; the ABI stake (8.1%) is described as a financial investment. Anchor 0.30: mostly one logic, minor variants.",
+  "over_divergence": false,
+  "Delta": 0.3,
+  "Delta_evidence": "Live: Marlboro, discount brands, Copenhagen/Skoal, on!, on! PLUS (national launch Q3 2026), NJOY tobacco/menthol, Optimize & Accelerate. NJOY ACE is off the market since 31 Mar 2025; Horizon and non-nicotine products are announced only. US-only and narrower than PMI and BAT (peer breadth is general knowledge). Anchor 0.30.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Q3 net revenues $6,132M, +1.0%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%, no reversal shown"
+   },
+   {
+    "n": 2,
+    "bullet": "Q3 revenues net of excise $5,441M, +3.6%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 3,
+    "bullet": "Net revenues last four quarters",
+    "counted": false,
+    "skip_reason": "(c) restates a fact already counted",
+    "class": "",
+    "test": "",
+    "reason": "First fact is prior quarters; Q3 already counted"
+   },
+   {
+    "n": 4,
+    "bullet": "Q3 OCI $3,399M, +2.2%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 5,
+    "bullet": "Q3 OCI margin 62.5% vs 63.3%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-0.8 pt"
+   },
+   {
+    "n": 6,
+    "bullet": "FY2025 adjusted OCI margin 62.4%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 7,
+    "bullet": "FY2025 GAAP operating income -11.9%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 8,
+    "bullet": "Q3 net earnings $2,518M, +6.0%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 9,
+    "bullet": "Q3 adjusted EPS $1.52, +4.8%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 10,
+    "bullet": "Adjusted EPS by quarter",
+    "counted": false,
+    "skip_reason": "(c) restates a fact already counted",
+    "class": "",
+    "test": "",
+    "reason": "First fact is prior quarters; Q3 already counted"
+   },
+   {
+    "n": 11,
+    "bullet": "Q2 net earnings -3.4%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 12,
+    "bullet": "9M adjusted EPS $4.33, +5.1%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%; nine-month total is not an annual total, so not skipped"
+   },
+   {
+    "n": 13,
+    "bullet": "9M net earnings $6,999M, +20.1%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20% year on year"
+   },
+   {
+    "n": 14,
+    "bullet": "FY2025 adjusted EPS +4.4%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 15,
+    "bullet": "FY2025 net earnings -38.3%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 16,
+    "bullet": "9M operating cash flow $6,151M vs $6,019M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+2.2%"
+   },
+   {
+    "n": 17,
+    "bullet": "9M capex $259M vs $124M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+109%, but the base is about 0.7% of nine-month revenue, below the 1% floor"
+   },
+   {
+    "n": 18,
+    "bullet": "9M free cash flow about $5,892M vs $5,895M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Flat"
+   },
+   {
+    "n": 19,
+    "bullet": "30 Sep total debt $24,061M, cash $2,697M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No year-on-year comparison"
+   },
+   {
+    "n": 20,
+    "bullet": "31 Dec 2025 net debt",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 21,
+    "bullet": "Net debt by quarter",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is prior quarters"
+   },
+   {
+    "n": 22,
+    "bullet": "31 Dec 2025 headcount about 5,900",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 23,
+    "bullet": "Q3 release says more than 5,000 employees",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 24,
+    "bullet": "29 Oct FY2026 EPS guidance raised to $5.66-$5.74",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance raised"
+   },
+   {
+    "n": 25,
+    "bullet": "Guidance history",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "Prior guidance steps"
+   },
+   {
+    "n": 26,
+    "bullet": "Call transcript gives prior range as 2.5%-5%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "Source conflict about prior guidance"
+   },
+   {
+    "n": 27,
+    "bullet": "30 Jul capex guidance raised to $375-$450M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance raised, dated inside Q3"
+   },
+   {
+    "n": 28,
+    "bullet": "Marlboro share 39.5%, -1.0 pt",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below rate threshold"
+   },
+   {
+    "n": 29,
+    "bullet": "Cigarette shipments -2.9%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 30,
+    "bullet": "Oral tobacco OCI -5.4%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 31,
+    "bullet": "Oral retail share 27.9%, -2.7 pts",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 3 pts and below 20% of prior"
+   },
+   {
+    "n": 32,
+    "bullet": "Dividends $1.7B, buybacks $400M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   }
+  ],
+  "phi": 0.15,
+  "n_claims": 20,
+  "seals": {
+   "s1": {
+    "low": 0.25,
+    "high": 0.25,
+    "score": 0.25,
+    "contested": false,
+    "evidence": "The anchor vision 'Moving Beyond Smoking' has its smoke-free goals 'under reassessment' since 28 Jan 2026 while the 2028 EPS goal was kept (sections 2, 6); no settlement or priority rule is shown."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Pay uses adjusted EPS growth, cash and OCI; over 60% of long-term pay is performance-based; no disputes found (section 9). Not 1.00: no evidenced link to the smoke-free anchor, weights not retrieved."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "The e-vapor business depends on illicit-market enforcement and ITC/patent outcomes: NJOY ACE excluded, All Other OCI -$241M (section 5), 'guidance can change' on FDA enforcement; no hedge shown."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "E-vapor impairments and the ACE withdrawal followed the ITC order and illicit market (external force); ACE has no return date (section 7)."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Expansion beyond the US and nicotine is a stated decision; ABI is explained as a financial investment. Sections 6-7 list no drift."
+   }
+  },
+  "omega_q": 0.55,
+  "mvs_pass": false,
+  "omega_eff": 0.49,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "Smoke-free goals and 2028 EPS goal",
+     "evidence": "Goals under reassessment, EPS goal kept"
+    },
+    {
+     "between": "Oral growth strategy and results",
+     "evidence": "Oral share -2.7 pts, 9M oral OCI -10.1%"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Vision: Moving Beyond Smoking",
+     "hidden_prerequisite": "Effective enforcement against illicit e-vapor",
+     "evidence": "Illicit disposables are the majority of the category"
+    },
+    {
+     "commitment": "At least five non-nicotine products by 2028",
+     "hidden_prerequisite": "Products actually in development",
+     "evidence": "Listed as announced only"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "normal",
+   "value": 0.3,
+   "evidence": "Industry cigarette volume -5%, discount share +2.0 pts and FDA/ITC activity: ongoing competition and policy change; the core cigarette business is not newly shocked."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Cash $2,697M and a buyback expanded by $1B, but smoke-free goals were put under reassessment, so not 1.25; the cause was the illicit market, not lack of capacity, so not 0.75."
+  },
+  "gamma": 0.3,
+  "theta": 0.49,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Lo",
+   "Omega": "Lo"
+  },
+  "edge_axes": [
+   "Omega"
+  ],
+  "state": "Baseline Decay",
+  "state_set": [
+   "Baseline Decay",
+   "Stable Equilibrium"
+  ],
+  "confidence": 0.55,
+  "hardest_judgment": "Seal 1 at 0.25: I read the reassessed smoke-free goals as an unresolved conflict touching the anchor vision; 0.75 would pass the gate and give Stable Equilibrium. Omega_Q (0.55) is exactly 0.05 from the cut-off, so I listed the Omega edge literally although the gate fails."
+ },
+ {
+  "system": "conedison",
+  "D": 0.2,
+  "D_evidence": "CECONY is 92% of nine-month revenue; O&R and Transmission are each below the 10% test; electric, gas and steam share one rate-regulated model. Between anchors 0.10 and 0.30.",
+  "over_divergence": false,
+  "Delta": 0.5,
+  "Delta_evidence": "Live: electric, gas and steam delivery, O&R, Rockland, Transmission, Propel NY ($3.26B JV), 28 substations, reliability contingency plan, climate resilience, proactive planning ($90M and $96M), UTEN. Renewables ownership and dispatch rights are announced only; MVP and Honeoye sold. About the median peer; large utilities run similar capital programmes (general knowledge).",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Q3 revenue $4,913M, +8.4%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 2,
+    "bullet": "FY2025 revenue +10.9%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 3,
+    "bullet": "Q3 operating margin 23.8% vs 21.4%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+2.4 pts, below threshold"
+   },
+   {
+    "n": 4,
+    "bullet": "9M operating margin 20.6%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 5,
+    "bullet": "FY2025 operating margin",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 6,
+    "bullet": "Q3 net income $766M vs $688M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+11.3%"
+   },
+   {
+    "n": 7,
+    "bullet": "Q3 adjusted EPS $2.07 vs $1.90",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+8.9%"
+   },
+   {
+    "n": 8,
+    "bullet": "9M adjusted EPS $5.08 vs $4.82",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+5.4%"
+   },
+   {
+    "n": 9,
+    "bullet": "9M GAAP EPS $5.44 vs $4.84",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+12.4%"
+   },
+   {
+    "n": 10,
+    "bullet": "FY2025 adjusted EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 11,
+    "bullet": "9M free cash flow proxy about -$1,230M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 12,
+    "bullet": "Net debt about $26,743M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 13,
+    "bullet": "Equity $26,295M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 14,
+    "bullet": "Headcount change not available",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "States no fact"
+   },
+   {
+    "n": 15,
+    "bullet": "2026 EPS guidance narrowed to $6.05-$6.15",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Narrowed around an unchanged midpoint; not raised, cut or withdrawn"
+   },
+   {
+    "n": 16,
+    "bullet": "Q4 2025 adjusted EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 17,
+    "bullet": "Q1 2026 adjusted EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 18,
+    "bullet": "Q2 2026 adjusted EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 19,
+    "bullet": "Quarterly revenue trend",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is Q4 2025"
+   },
+   {
+    "n": 20,
+    "bullet": "February 2026 equity issuance",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 21,
+    "bullet": "Dilution cut Q3 EPS by $0.05",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 22,
+    "bullet": "Credit ratings at 30 Sept",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No change reported this quarter"
+   },
+   {
+    "n": 23,
+    "bullet": "Annualised dividend $3.55, +4.4%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%; routine annual rise"
+   }
+  ],
+  "phi": 0.0,
+  "n_claims": 14,
+  "seals": {
+   "s1": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Capital programme and credit/financing assumptions pull apart: 9M operating cash $2,825M vs investing $4,055M, Moody's negative outlook, $1,200M equity planned for 2027 (sections 2, 5, 6). Core rate-base growth is settled by the rate plans to Dec 2028, so the conflict is confined to non-core commitments."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "55% of annual incentive is adjusted EPS, say-on-pay 92.78%, union contract ratified by 92%. Not 1.00: the state affordability-incentive policy is not reconciled with current weights (section 6)."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Dependence on external capital: cash down from $1,630M to $101M, equity needs rising, downgrade thresholds in place (section 5). Thresholds are disclosed but no hedge is shown."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "The rate request was cut only after public pushback and the PSC order of 22 Jan 2026 (87% first-year electric cut)."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "MVP and Honeoye sales narrow the scope to regulated utilities; no drift listed."
+   }
+  },
+  "omega_q": 0.6,
+  "mvs_pass": true,
+  "omega_eff": 0.6,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "Rate-base growth and customer affordability",
+     "evidence": "8.7% rate-base CAGR vs about 2.8% annual revenue path"
+    },
+    {
+     "between": "Capital programme and cash generation",
+     "evidence": "Investing outflow exceeds operating cash by about $1,230M"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "6-7% adjusted EPS growth",
+     "hidden_prerequisite": "Continued equity and debt access at tolerable cost",
+     "evidence": "Moody's negative outlook; up to $3,300M equity in 2028-2030"
+    },
+    {
+     "commitment": "Rate-base growth to 2030",
+     "hidden_prerequisite": "Regulators accept the next rate filing",
+     "evidence": "Chapter 58 effect still being assessed"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "normal",
+   "value": 0.3,
+   "evidence": "Rate plans fixed to Dec 2028; affordability index, Chapter 58 and a July storm are policy change and ordinary shocks, mostly effective from 2027."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Cash fell to $101M and the credit outlook is negative, so not 1.25; the capital plan and dividend were not cut, so not 0.75."
+  },
+  "gamma": 0.3,
+  "theta": 0.6,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Hi",
+   "Omega": "Hi"
+  },
+  "edge_axes": [
+   "Delta"
+  ],
+  "state": "Optimized Stagnation",
+  "state_set": [
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "confidence": 0.55,
+  "hardest_judgment": "Density at exactly 0.50: many live capital projects, but the dossier gives no project counts for peers, and the point state depends on this call."
+ },
+ {
+  "system": "rivian",
+  "D": 0.5,
+  "D_evidence": "Automotive sales and the RV Tech joint venture differ: the JV earned $354M of $2,155M revenue (16%), with VW as customer, milestone funding and 50/50 governance. Two distinct logics at material scale: anchor 0.50.",
+  "over_divergence": false,
+  "Delta": 0.65,
+  "Delta_evidence": "Live: R1T/R1S, commercial van, R2 with second shift, R2 single-motor, R2 LiDAR/RAP1 early production, Georgia plant, RV Tech JV, Autonomy+, Point to Point early access. D2 robotaxi and AI integrations are announced only and not counted. Richer than Lucid and Ford Model e, narrower than Tesla (general knowledge). Just under anchor 0.70.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Q3 revenue $2,155M, +38%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20%"
+   },
+   {
+    "n": 2,
+    "bullet": "Q3 operating margin -41% vs -63%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "22-pt change"
+   },
+   {
+    "n": 3,
+    "bullet": "Q3 net loss $913M vs $1,173M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-22%"
+   },
+   {
+    "n": 4,
+    "bullet": "Q3 EPS -$0.63 vs -$0.96",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-34%"
+   },
+   {
+    "n": 5,
+    "bullet": "Q3 free cash flow -$1,124M vs -$421M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+167%"
+   },
+   {
+    "n": 6,
+    "bullet": "Cash and investments $5,502M vs $7,088M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-22%"
+   },
+   {
+    "n": 7,
+    "bullet": "Long-term debt $4,446M vs $4,440M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No material change"
+   },
+   {
+    "n": 8,
+    "bullet": "October $1.0B VW term loan",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "1",
+    "reason": "New financing event"
+   },
+   {
+    "n": 9,
+    "bullet": "Headcount at 31 Dec 2025",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 10,
+    "bullet": "Proxy headcount 13,624",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 11,
+    "bullet": "June 2026 job cuts",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 12,
+    "bullet": "Delivery guidance 67,000-70,000, low end raised",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance raised"
+   },
+   {
+    "n": 13,
+    "bullet": "Adjusted EBITDA guidance improved",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance raised"
+   },
+   {
+    "n": 14,
+    "bullet": "Capex guidance $1.40B-$1.50B, was $1.95B-$2.05B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance cut"
+   },
+   {
+    "n": 15,
+    "bullet": "Q3 deliveries 19,248, +46%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20%"
+   },
+   {
+    "n": 16,
+    "bullet": "Deliveries vs year to date and implied Q4",
+    "counted": false,
+    "skip_reason": "(c) restates a fact already counted",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 17,
+    "bullet": "Q3 gross profit $176M vs $24M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20%; base is 1.5% of revenue"
+   },
+   {
+    "n": 18,
+    "bullet": "Automotive gross profit -$80M vs -$36M in Q2",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Sequential only; already negative, no reversal"
+   },
+   {
+    "n": 19,
+    "bullet": "Software and services gross profit $256M, +$102M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "About +66%"
+   },
+   {
+    "n": 20,
+    "bullet": "VW JV revenue $354M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 21,
+    "bullet": "FY2025 results",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 22,
+    "bullet": "Revenue trend by quarter",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is Q4 2025"
+   },
+   {
+    "n": 23,
+    "bullet": "Gross profit trend",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is Q4 2025"
+   },
+   {
+    "n": 24,
+    "bullet": "Q1 2026 EPS unclear",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   }
+  ],
+  "phi": 0.813,
+  "n_claims": 16,
+  "seals": {
+   "s1": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Non-core conflicts: R2 launch trim $57,990 vs the roughly $45,000 price touted; Point to Point said not to need LiDAR while LiDAR R2 production begins (section 6). The R2 volume anchor itself is being executed. Capex cuts are not used here."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "PSUs track R2 deliveries and the CEO award has operating-income and cash-flow targets. Not 1.00: the 2021 award was replaced by a larger one and $350M of expected receipts was added to bonus cash flow (section 9)."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Single-counterparty dependence on VW: 59% of software and services revenue (section 5); no hedge shown."
+   },
+   "s4": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "R2 fastener fault found 17 Sep and recalled 24 Sep 2026; section 7 shows no late correction. Not 1.00: a second clear correction within four quarters is not documented."
+   },
+   "s5": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Blurred boundary in one area: VW is JV co-owner, main software customer, funder and lender."
+   }
+  },
+  "omega_q": 0.6,
+  "mvs_pass": true,
+  "omega_eff": 0.6,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "R2 volume ramp and profitable scaling",
+     "evidence": "Automotive gross profit -$80M; R2 ramp added about $120M cost"
+    },
+    {
+     "between": "Georgia scale-up and funding",
+     "evidence": "First phase raised to 300,000 while DOE loan fell to $4.5B"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "R2 as volume engine",
+     "hidden_prerequisite": "Memory chip supply",
+     "evidence": "CEO's biggest R2 worry is not demand; chip squeeze"
+    },
+    {
+     "commitment": "Software margin source",
+     "hidden_prerequisite": "VW milestones continue",
+     "evidence": "VW commitment is milestone-dependent"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "US EV sales -39.5% after incentives expired, tariff ruling and refund dispute, memory chip squeeze; pro forma liquidity of $7.095B means survival is not openly in question."
+  },
+  "alpha_hat": {
+   "value": 0.75,
+   "evidence": "Capex guidance cut from $1.95B-$2.05B to $1.40B-$1.50B, repeated layoffs under cost pressure and a doubled cash burn show commitments being trimmed."
+  },
+  "gamma": 0.667,
+  "theta": 0.45,
+  "rupture_flag": true,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Hi",
+   "Omega": "Lo"
+  },
+  "edge_axes": [
+   "D"
+  ],
+  "state": "Novel Outcome",
+  "state_set": [
+   "Novel Outcome",
+   "Entropic Dissolution"
+  ],
+  "confidence": 0.5,
+  "hardest_judgment": "alpha-hat at 0.75: the dossier does not say why capex was cut. At 1.00, Gamma falls to 0.50 and Omega becomes Hi, which would give the Emergent state; the rupture flag stays set either way."
+ },
+ {
+  "system": "boj",
+  "D": 0.55,
+  "D_evidence": "Policy rate, JGB purchase reduction and ETF/J-REIT disposal are separately decided instruments with their own schedules. Peers also pair rates with balance-sheet reduction (BoE and Fed holdings, section 11); ETF disposal makes the BOJ slightly more divergent. Just above anchor 0.50.",
+  "over_divergence": false,
+  "Delta": 0.5,
+  "Delta_evidence": "In use: rate guideline and its corridor (one Thread), JGB reduction plan, securities lending, ETF disposal, J-REIT disposal, climate operations, Outlook Report. Announced only: 2 trn yen hold, nimble tools, faster ETF sales. Running off: interim assessment, lending support. About the median peer (peer toolkits are general knowledge).",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Nov core CPI +2.6% vs 3.0% a year earlier",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-0.4 pt; no target crossing against the comparison"
+   },
+   {
+    "n": 2,
+    "bullet": "Oct core CPI +2.2%, up from about 1.5%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Crossed the Bank's own 2% target from below"
+   },
+   {
+    "n": 3,
+    "bullet": "Nov core-core CPI +2.2%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 4,
+    "bullet": "Nov headline CPI +2.5% vs +2.3% in October",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Small sequential change"
+   },
+   {
+    "n": 5,
+    "bullet": "Tankan DI 27",
+    "counted": false,
+    "skip_reason": "(b) outside the declared boundary",
+    "class": "",
+    "test": "",
+    "reason": "Macro data the Bank does not target"
+   },
+   {
+    "n": 6,
+    "bullet": "Firms' price expectations 2.5%",
+    "counted": false,
+    "skip_reason": "(b) outside the declared boundary",
+    "class": "",
+    "test": "",
+    "reason": "Survey data, not the targeted indicator"
+   },
+   {
+    "n": 7,
+    "bullet": "Call rate about 1.5% vs 0.75%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+0.75 pt is below the rate threshold; continues the announced hike path, not a regime change"
+   },
+   {
+    "n": 8,
+    "bullet": "Deposit facility rate 1.5%",
+    "counted": false,
+    "skip_reason": "(c) restates a fact already counted",
+    "class": "",
+    "test": "",
+    "reason": "Same 18 Dec decision"
+   },
+   {
+    "n": 9,
+    "bullet": "Basic loan rate 1.75%",
+    "counted": false,
+    "skip_reason": "(c) restates a fact already counted",
+    "class": "",
+    "test": "",
+    "reason": "Same 18 Dec decision"
+   },
+   {
+    "n": 10,
+    "bullet": "Rate path",
+    "counted": false,
+    "skip_reason": "(c) restates a fact already counted",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 11,
+    "bullet": "30 Oct hold at 1.25%, 8-1",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Regular meeting, no change"
+   },
+   {
+    "n": 12,
+    "bullet": "Total assets 627.5 trn yen, -10.1%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 13,
+    "bullet": "JGB holdings -9.2%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 14,
+    "bullet": "Current account balances -16.2%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 15,
+    "bullet": "ETF holdings -0.8%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 16,
+    "bullet": "Jan-Mar 2026 JGB purchases",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 17,
+    "bullet": "Oct-Dec planned JGB purchases 2.3 vs 3.3 trn yen a month",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-30% year on year"
+   },
+   {
+    "n": 18,
+    "bullet": "Unrealised JGB loss, Nov 2025",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 19,
+    "bullet": "Fiscal balance not retrieved; issuance proxy",
+    "counted": false,
+    "skip_reason": "(b) outside the declared boundary",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 20,
+    "bullet": "10-year JGB yield 3.000%",
+    "counted": false,
+    "skip_reason": "(b) outside the declared boundary",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 21,
+    "bullet": "USD/JPY about 161",
+    "counted": false,
+    "skip_reason": "(b) outside the declared boundary",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 22,
+    "bullet": "Q3 GDP -0.8% annualised",
+    "counted": false,
+    "skip_reason": "(b) outside the declared boundary",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 23,
+    "bullet": "2026 shunto +5.01%",
+    "counted": false,
+    "skip_reason": "(b) outside the declared boundary",
+    "class": "",
+    "test": "",
+    "reason": ""
+   }
+  ],
+  "phi": 0.182,
+  "n_claims": 11,
+  "seals": {
+   "s1": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Hiking while pausing the taper from April 2027 is a tension (section 6), but it was settled by Board decision on 16 Jun 2026 and the nimble-response rule sets the priority. No unresolved conflict between commitments."
+   },
+   "s2": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Two new government-nominated members, Asada and Sato, dissented against hikes in September and December (sections 5, 9): an unresolved Board split below the Governor. A causal link to appointment is not established."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Forecasts depend on Dubai crude falling from about $105 to about $70 and exclude the planned food tax cut (section 5)."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "The taper pause of 16 Jun 2026 followed the yield spike; section 7 names market yields as the forcing party."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Scope changes are made by published Board decisions; ETF timing is stated to be the Bank's alone. No drift listed."
+   }
+  },
+  "omega_q": 0.6,
+  "mvs_pass": true,
+  "omega_eff": 0.6,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "Rate tightening and taper pause",
+     "evidence": "Both decided 16 Jun 2026, Tamura dissenting"
+    },
+    {
+     "between": "Board factions",
+     "evidence": "Takata wanted higher rates; Asada and Sato wanted to hold"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Return to 2% in the later projection period",
+     "hidden_prerequisite": "Oil price decline",
+     "evidence": "Crude assumption $105 to $70"
+    },
+    {
+     "commitment": "Continued hikes",
+     "hidden_prerequisite": "A known neutral rate",
+     "evidence": "Estimate spans 1.1% to 2.5%"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "10-year yield at a 30-year high, 'Honebuto Shock', yen about 161, GDP -0.8% annualised, fiscal loosening against tightening."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Low real rates leave room to hike, but the taper was paused, so not 1.25; hikes and faster ETF sales continue, so not 0.75."
+  },
+  "gamma": 0.5,
+  "theta": 0.6,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Hi",
+   "Omega": "Hi"
+  },
+  "edge_axes": [
+   "D",
+   "Delta"
+  ],
+  "state": "Emergent: Controlled Outcome or Laminar Emergence",
+  "state_set": [
+   "Emergent: Controlled Outcome or Laminar Emergence",
+   "Latent Decay",
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "confidence": 0.4,
+  "hardest_judgment": "Claim 7: whether the 18 Dec hike is a new event. I read it as continuing the announced path (routine); calling it novel would raise phi to 0.273 without setting the flag. D and Delta both sit on the Edge, so the state is weakly determined."
+ },
+ {
+  "system": "wbd",
+  "D": 0.6,
+  "D_evidence": "Q2 2026 revenue: Streaming $3,079M (subscriptions), Studios $2,328M (theatrical and content), Linear $3,991M (advertising and distribution), each its own segment well above 10%. More varied than Netflix, less than Disney or Comcast (general knowledge). Between anchors 0.50 and 0.70.",
+  "over_divergence": false,
+  "Delta": 0.45,
+  "Delta_evidence": "Live: HBO Max, discovery+, Harry Potter series, DC films, H2 2026 film slate, Games, CNN, TNT Sports. Linear is declining (-17% ex-FX), the spin-off and Netflix deal ran off, and TV consolidation is announced only. Slightly below the median peer, since Disney and Comcast have wider activities (general knowledge).",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Q2 revenue $8,717M, -11%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 2,
+    "bullet": "Q2 operating margin 2.7% vs -1.9%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Turned from negative to positive"
+   },
+   {
+    "n": 3,
+    "bullet": "Q2 net income $149M vs $1,580M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-91%"
+   },
+   {
+    "n": 4,
+    "bullet": "Q2 diluted EPS $0.06 vs $0.63",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-90%"
+   },
+   {
+    "n": 5,
+    "bullet": "Q2 free cash flow $572M, -19%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 6,
+    "bullet": "Net debt $29.7B vs $29.0B at year-end",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Small change"
+   },
+   {
+    "n": 7,
+    "bullet": "Headcount at 31 Dec 2025",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 8,
+    "bullet": "Q2 adjusted EBITDA -4%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 9,
+    "bullet": "Streaming revenue +10%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 10,
+    "bullet": "Streaming adjusted EBITDA +75%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20%"
+   },
+   {
+    "n": 11,
+    "bullet": "Studios revenue -39%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20%"
+   },
+   {
+    "n": 12,
+    "bullet": "Studios adjusted EBITDA -89%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20%"
+   },
+   {
+    "n": 13,
+    "bullet": "Linear revenue -17%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 14,
+    "bullet": "Linear advertising -27%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "At least 20%"
+   },
+   {
+    "n": 15,
+    "bullet": "FY2025 revenue",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 16,
+    "bullet": "FY2025 net income",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 17,
+    "bullet": "FY2025 free cash flow",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 18,
+    "bullet": "Q4 2025 subscribers",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 19,
+    "bullet": "Q1 2026 net loss",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 20,
+    "bullet": "Q1 2026 free cash flow",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 21,
+    "bullet": "Revenue trend",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is Q3 2025"
+   },
+   {
+    "n": 22,
+    "bullet": "Adjusted EBITDA trend",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is Q3 2025"
+   },
+   {
+    "n": 23,
+    "bullet": "Free cash flow trend",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is Q3 2025"
+   },
+   {
+    "n": 24,
+    "bullet": "Net leverage trend",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "First fact is Q3 2025"
+   },
+   {
+    "n": 25,
+    "bullet": "Stopped reporting quarterly streaming subscribers",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "1",
+    "reason": "New disclosure policy that did not exist before"
+   }
+  ],
+  "phi": 0.571,
+  "n_claims": 14,
+  "seals": {
+   "s1": {
+    "low": 0.25,
+    "high": 0.5,
+    "score": 0.375,
+    "contested": true,
+    "evidence": "Commitment to at least 30 films a year and $1.5B added production spending sits against over $6B of synergies and a reported cut of up to 8,000 jobs. Contested: an unnamed source reports the cuts, Skydance disputes them."
+   },
+   "s2": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Zaslav's exit package keeps up to $335M of tax reimbursement after an 82% vote against; say-on-pay failed with 84.3% against. The misalignment is at the top, but the dossier shows no harm to execution, so 0.25 is not met; 0.50 is the nearest level."
+   },
+   "s3": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Sections 5-7 list no decision shown to rest on wrong information; the NBA effect on advertising is quantified."
+   },
+   "s4": {
+    "low": 0.25,
+    "high": 0.25,
+    "score": 0.25,
+    "contested": false,
+    "evidence": "Pay was rejected in 2025 (40.5% support) and twice in 2026 (parachute and say-on-pay) with no change found; other corrections were forced by bidders and states."
+   },
+   "s5": {
+    "low": 0.25,
+    "high": 0.25,
+    "score": 0.25,
+    "contested": false,
+    "evidence": "Scope was redefined three times under bid pressure: split (June 2025), partial sale to Netflix (Dec 2025), whole sale to Paramount (Feb 2026)."
+   }
+  },
+  "omega_q": 0.425,
+  "mvs_pass": false,
+  "omega_eff": 0.425,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "Board and shareholders",
+     "evidence": "Failed pay votes; gross-up kept"
+    },
+    {
+     "between": "Streaming and Studios/Linear",
+     "evidence": "Streaming EBITDA +75%, Studios -89%"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Over $3B Studios profit",
+     "hidden_prerequisite": "Stable studio staffing and slate after the merger",
+     "evidence": "Studios EBITDA $96M; layoff waves expected early 2027"
+    },
+    {
+     "commitment": "30 films a year",
+     "hidden_prerequisite": "Synergies not taken from production",
+     "evidence": "Over $6B synergy target"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "Hostile bid and change of control, linear advertising -27%, NBA loss, twelve-state lawsuit. The sale was the Node's own agreed plan and solvency was not in question, so not crisis."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Leverage 3.4x with positive free cash flow of $572M: limited buffer, but plans changed because of bids, not lack of capacity."
+  },
+  "gamma": 0.5,
+  "theta": 0.425,
+  "rupture_flag": true,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Lo",
+   "Omega": "Lo"
+  },
+  "edge_axes": [
+   "Delta",
+   "gate"
+  ],
+  "state": "Spark Without Fuel",
+  "state_set": [
+   "Spark Without Fuel",
+   "Novel Outcome",
+   "Latent Decay",
+   "Emergent: Controlled Outcome or Laminar Emergence"
+  ],
+  "confidence": 0.45,
+  "hardest_judgment": "Seal 2: no level fits a top-level misalignment without evidenced harm to execution; I chose 0.50. The Omega flip in the state set follows the literal gate Edge rule, although Omega_Q would stay below 0.50 even if Seal 1 were 0.50."
+ },
+ {
+  "system": "unilever",
+  "D": 0.35,
+  "D_evidence": "Four groups (Beauty & Wellbeing 26%, Personal Care 27%, Home Care 23%, Foods 23% of Q3 turnover) sell branded consumer goods through a shared retail model; Foods is the most separate and is leaving. Slightly above anchor 0.30.",
+  "over_divergence": false,
+  "Delta": 0.45,
+  "Delta_evidence": "Live: four business groups, Foods separation (200+ employees), Dr. Squatch, Gruns, Liquid I.V., Nutrafol, buyback. Running off: Graze, Indonesia Tea, Kwality Wall's, Portuguese JV, Colombia/Ecuador. Announced only: EUR 1bn productivity target, regional units. Slightly below the median peer because the portfolio is being pruned (peer breadth is general knowledge).",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "FY2025 turnover -3.8%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 2,
+    "bullet": "H1 2026 turnover +0.5%",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 3,
+    "bullet": "Q3 turnover EUR 13.3bn, +6.7%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Below 20%"
+   },
+   {
+    "n": 4,
+    "bullet": "FY2025 UOM",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 5,
+    "bullet": "H1 2026 UOM",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 6,
+    "bullet": "FY2025 net profit",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 7,
+    "bullet": "FY2025 diluted EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 8,
+    "bullet": "FY2025 underlying EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 9,
+    "bullet": "H1 underlying EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 10,
+    "bullet": "H1 diluted EPS",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 11,
+    "bullet": "FY2025 free cash flow",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 12,
+    "bullet": "FY2025 net debt",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 13,
+    "bullet": "FY2025 leverage",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 14,
+    "bullet": "H1 free cash flow and net debt not available",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 15,
+    "bullet": "FY2025 staff costs",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 16,
+    "bullet": "Headcount not found",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": "States no fact"
+   },
+   {
+    "n": 17,
+    "bullet": "FY2025 USG",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 18,
+    "bullet": "FY2025 UVG",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 19,
+    "bullet": "H1 USG",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 20,
+    "bullet": "H1 UVG",
+    "counted": false,
+    "skip_reason": "(a) not about the current quarter",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 21,
+    "bullet": "Q3 USG 5.2%, within guidance",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Inside guided range"
+   },
+   {
+    "n": 22,
+    "bullet": "Q3 UVG 2.9%, below Q2 rate",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Guidance of at least 3% is for the full year; the change is below 3 pts"
+   },
+   {
+    "n": 23,
+    "bullet": "9M UVG 3.8%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Consistent with guidance"
+   },
+   {
+    "n": 24,
+    "bullet": "Q3 Foods USG 0.1%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 25,
+    "bullet": "Q3 developed-markets USG -0.9%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No prior-period comparison"
+   },
+   {
+    "n": 26,
+    "bullet": "FY2026 volume guidance raised to at least 3%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance raised"
+   }
+  ],
+  "phi": 0.143,
+  "n_claims": 7,
+  "seals": {
+   "s1": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "The pureplay goal against the retained Foods interest is addressed by the stated plan to sell down the 9.9% stake; weak Foods volume sits in the business being separated."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Bonus uses USG 40%, operating profit 30% and cash flow 30%. Not 1.00: the CEO PSP target rises to 350% of salary after a 70% bonus outcome (section 6)."
+   },
+   "s3": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Commodity cost exposure is being passed through in prices; sections 5-7 list no information failure or dependency shown to be unmeasured."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "The malus and clawback review followed shareholder pressure at the 30 Apr 2025 vote (section 7: 'Shareholders forced the review')."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Ten transactions serve a stated HPC focus. Not 1.00: the 19.9% Magnum stake has no sell-down status found."
+   }
+  },
+  "omega_q": 0.7,
+  "mvs_pass": true,
+  "omega_eff": 0.7,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "Volume goal and pricing",
+     "evidence": "Q3 UPG rose to 2.3% as UVG slowed to 2.9%"
+    },
+    {
+     "between": "Wellbeing growth and channel reset",
+     "evidence": "Wellbeing fell high-single digit in Q3"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "HPC pureplay",
+     "hidden_prerequisite": "McCormick deal clears competition review",
+     "evidence": "CMA found it may substantially lessen competition"
+    },
+    {
+     "commitment": "Volume growth of at least 2%",
+     "hidden_prerequisite": "Emerging markets keep growing",
+     "evidence": "Emerging +9.5% vs developed -0.9%"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "normal",
+   "value": 0.3,
+   "evidence": "Commodity inflation, currency and merger review are significant, but peers face the same costs (P&G, Henkel, Reckitt) and demand is intact."
+  },
+  "alpha_hat": {
+   "value": 1.25,
+   "evidence": "Leverage 2.0x, FY2025 free cash flow EUR 5.9bn, volume guidance raised and buybacks continuing: pressures absorbed without cutting commitments."
+  },
+  "gamma": 0.24,
+  "theta": 0.875,
+  "rupture_flag": null,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Lo",
+   "Omega": "Hi"
+  },
+  "edge_axes": [
+   "Delta"
+  ],
+  "state": "Stable Equilibrium",
+  "state_set": [
+   "Stable Equilibrium",
+   "Optimized Stagnation"
+  ],
+  "confidence": 0.55,
+  "hardest_judgment": "Treating H1 2026 bullets as outside the current quarter leaves 7 counted claims, so phi (0.143) is INSUFFICIENT and no rupture flag is computed. Delta at 0.45 was the closest scoring call."
+ }
+]

@@ -1,0 +1,1649 @@
+[
+ {
+  "system": "apple",
+  "D": 0.4,
+  "D_evidence": "Hardware (iPhone $57.6B, Mac, iPad, Wearables in Sep qtr) and Services ($31.6B, 76.7% segment margin in Mar qtr) are two logics (product margin vs platform rent/licensing) but the dossier presents them as one integrated ecosystem model (sec 2 item 1: ecosystem 'drives engagement and Services growth'; 2.5B active devices as the base). Manufacturing outsourced (sec 1). Anchor: between 0.30 and 0.50; peer comparison (general knowledge, not a Node fact): Amazon, Microsoft, Samsung, Alphabet run more heterogeneous logics (cloud, retail, semiconductors), so Apple sits below the median peer.",
+  "over_divergence": false,
+  "Delta": 0.6,
+  "Delta_evidence": "Live Threads: iPhone Duo and Pro line (demand exceeds supply, sec 4.6); Gemini-based rebuilt Siri shipped WWDC Jun 2026 with three-tier on-device/Private Cloud Compute/Google Cloud architecture (sec 2.2-2.3, 7); iOS 27 Extensions letting third-party assistants be defaults (sec 8); planned AI usage limits and paid tiers (sec 2.8); India manufacturing shift (sec 2.5); EU App Store terms overhauled effective 1 Oct 2026 and Brazil opening (sec 2.9, 7); R&D $45.8B (+32.5%) and licensed intangibles $29.6B vs $16.1B (sec 3); $100B buyback (sec 2.6); foldable entry (~25% foldable share expected, sec 8). Anchor 0.70 'rich' not fully met because the product set is concentrated and AI capability is largely licensed; peer comparison (general knowledge) is that large consumer-tech peers also run many live programmes, so Apple is above but not clearly well above median: 0.60.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Revenue $114.5B +12%; record Sep qtr; guide was 9-11%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Result above the Node's own guided range (9-11%, or 9-10% per Fortune)."
+   },
+   {
+    "n": 2,
+    "bullet": "Net income $30.7B vs $27.5B; EPS $2.10 vs $1.85",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+11.8% YoY, no reversal or threshold."
+   },
+   {
+    "n": 3,
+    "bullet": "Gross margin 47.9% vs 47.2%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+0.7pp YoY, same direction, <3pp."
+   },
+   {
+    "n": 4,
+    "bullet": "Operating income $35.6B vs $32.4B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+9.9% YoY."
+   },
+   {
+    "n": 5,
+    "bullet": "iPhone $57.6B +17%; Sep-qtr record",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Seasonal (September-quarter) record excluded; +17% <20%."
+   },
+   {
+    "n": 6,
+    "bullet": "Mac $10.8B vs $8.7B (+24%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+24% YoY >=20% on a base above 1% of revenue."
+   },
+   {
+    "n": 7,
+    "bullet": "iPad $6.2B vs $7.0B (-10%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-10% YoY; no prior-trend comparison in bullet; <20%."
+   },
+   {
+    "n": 8,
+    "bullet": "Wearables $8.3B vs $9.0B (-8%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-8% YoY."
+   },
+   {
+    "n": 9,
+    "bullet": "Services $31.6B +9.8%; record",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Record continuing steady growth; deceleration but no reversal."
+   },
+   {
+    "n": 10,
+    "bullet": "Greater China $17.5B +21%; record",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+21% YoY >=20%."
+   },
+   {
+    "n": 11,
+    "bullet": "Operating cash flow ~$28B; ~$28B returned; dividend $0.27",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No YoY or guidance comparison."
+   },
+   {
+    "n": 12,
+    "bullet": "Inventories $14.54B vs $5.72B a year earlier",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+154% YoY; base well above 1% of quarterly revenue."
+   },
+   {
+    "n": 13,
+    "bullet": "Purchase obligations $89.7B vs $57.0B at Jun 2026",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Only a sequential comparison given; rule: no YoY or guidance comparison -> routine."
+   },
+   {
+    "n": 14,
+    "bullet": "FY2026 R&D $45.8B, up 32.5%; licensed intangibles $29.6B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "Annual total but adds facts not in quarterly bullets, so (d) does not apply; +32.5% >=20%."
+   },
+   {
+    "n": 15,
+    "bullet": "FY2026 totals (iPhone $254.1B, Mac, Services, EPS, buybacks)",
+    "counted": false,
+    "skip_reason": "d: annual totals restating the quarterly picture; first fact (iPhone FY total) adds nothing beyond quarterly bullets",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 16,
+    "bullet": "Counterpoint: smartphone shipments -20%; Apple share 22%",
+    "counted": false,
+    "skip_reason": "b: first fact is a market total",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 17,
+    "bullet": "Trend: Dec 2025 qtr $143.8B/+16%",
+    "counted": false,
+    "skip_reason": "a: not the current tau",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 18,
+    "bullet": "Trend: Mar 2026 qtr $111.2B/+17%",
+    "counted": false,
+    "skip_reason": "a: not the current tau",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 19,
+    "bullet": "Trend: Jun 2026 qtr $109.4B/+16%",
+    "counted": false,
+    "skip_reason": "a: not the current tau",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 20,
+    "bullet": "Trend: Sep 2026 qtr $114.5B/+12%",
+    "counted": false,
+    "skip_reason": "c: restates bullet 1",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 21,
+    "bullet": "Dec 2026 qtr guidance: revenue +7-10%, GM 45-46%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Routine new-quarter guidance issued with results; not a raise/cut of an existing guide; implied changes <20%."
+   }
+  ],
+  "phi": 0.333,
+  "n_claims": 15,
+  "seals": {
+   "s1": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Unresolved non-core conflict: asset-light AI (capex $9.0B vs $12.7B) against AI compute/inference demand, with Siri AI ramp costs a gross-margin headwind and Dec-qtr GM guided to 45-46% (sec 6, 5.1); usage limits/paid tiers (sec 2.8) are a partial, not stated, priority rule. Privacy vs Google Cloud reliance (sec 6) has a stated settlement (stateless processing, contract bars training), so no core conflict is evidenced."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Sections 6-7 list no incentive misalignment, labour dispute or partner conflict; leadership transition (Ternus CEO 1 Sep 2026, Cook executive chairman) was orderly (sec 1). No positive evidence of pay tied to goals for 1.00."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Critical dependencies named in sec 5-6 not hedged: Siri AI depends on Google Gemini (licence ~$1B/yr, unconfirmed) with no in-house fallback described; DRAM supply from three makers with prices expected to keep rising and $89.7B purchase obligations committed 'before memory pricing is known' (sec 6). The earlier Siri over-promise was corrected (Gemini rebuild shipped Jun 2026), so 0.25 not evidenced."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Corrections after external force in last 8 tau: EU DMA terms revised after the Apr 2025 EUR 500M fine and again 1 Oct 2026; Epic link-out compliance after the Apr 2025 contempt finding (sec 7). Not two uncorrected deviations, so not 0.25."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "No drift evidenced: AI partnership with Google, third-party cloud capacity and India shift are deliberate and publicly explained (joint statement 12 Jan 2026; sec 2.3, 2.5, 2.8); sections 6-7 show no unplanned diversification or stakes in partners."
+   }
+  },
+  "omega_q": 0.6,
+  "mvs_pass": true,
+  "omega_eff": 0.6,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "memory/component supply and gross margin commitment",
+     "evidence": "Memory 'hundred-year flood'; GM guided 45-46% vs 47.9%; inventory $14.54B and purchase obligations $89.7B (sec 3, 5, 6)"
+    },
+    {
+     "between": "Services growth and legal/regulatory regimes",
+     "evidence": "App Store commissions challenged in US (Epic cert granted), EU, UK; Google search payments under appeal (sec 6, 8)"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Privacy-first Apple Intelligence (sec 2.2-2.3)",
+     "hidden_prerequisite": "Continued Google Gemini/Google Cloud access on acceptable terms",
+     "evidence": "Joint statement 12 Jan 2026; contract terms on training unverified (sec 6)"
+    },
+    {
+     "commitment": "Premium positioning and margin (sec 2.4, 2.7)",
+     "hidden_prerequisite": "Memory prices normalising",
+     "evidence": "Apple expects prices to keep rising beyond Dec qtr (sec 5.3)"
+    },
+    {
+     "commitment": "Greater China growth",
+     "hidden_prerequisite": "No Chinese government restriction",
+     "evidence": "10-K flags restrictions that could force exit at short notice (sec 6)"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "Major shifts touching the core over last 4 tau: memory price shock ('100-year flood', DRAM contract +13-18% in Q3), smartphone market -20% YoY in Q3 per Counterpoint, tariff regime overturned and replaced (IEEPA struck, Section 301), and multi-jurisdiction antitrust (sec 8). Not crisis: no survival question."
+  },
+  "alpha_hat": {
+   "value": 1.25,
+   "evidence": "FY2026 operating cash flow $145.1B, net income $132.2B; buyback expanded $100B and dividend raised; ~$28B returned in Sep qtr; memory shock absorbed via pricing, inventory buffer and refunds (sec 1, 2.6, 3, 4.7). No commitment cut or deferred for lack of capacity."
+  },
+  "gamma": 0.4,
+  "theta": 0.75,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Hi",
+   "Omega": "Hi"
+  },
+  "edge_axes": [],
+  "state": "Optimized Stagnation",
+  "state_set": [
+   "Optimized Stagnation"
+  ],
+  "confidence": 0.55,
+  "hardest_judgment": "D = 0.40. Hardware and Services are arguably two distinct logics at material scale (which would be 0.50), but the dossier frames them as one integrated ecosystem and peers are more heterogeneous; D alone decides Optimized Stagnation vs Emergent."
+ },
+ {
+  "system": "pfizer",
+  "D": 0.5,
+  "D_evidence": "Distinct logics at material scale: growth specialty/oncology portfolio (launched and acquired +32%, Padcev, Lorbrena), legacy franchises being managed through LOE (~23% of 2025 sales losing exclusivity; Eliquis in alliance with BMS), government-contract COVID products in run-off (Paxlovid -63%), vaccines (Prevnar, Lyme), and a new obesity entry (Metsera, Blackstone co-funding) (sec 1, 2.5, 3). Anchor 0.50: peer comparison (general knowledge) is that large pharma peers typically combine similar mixes, so Pfizer is about as divergent as the median peer, not clearly more.",
+  "over_divergence": false,
+  "Delta": 0.7,
+  "Delta_evidence": "More than 20 Phase 3 starts in 2026, nearly double 2025 (sec 4.6); 13 berobenatide Phase 3 starts (sec 2.5); 2026 readouts/approvals: Elrexfio MagnetisMM-32, Litfulo vitiligo, Tukysa frontline, Lyme MAA validated (sec 3); new deals Innovent (May 2026) and Starna in-licensing (sec 3, 6); mevrometostat, amylin programmes (sec 10); cost programme raised to $9.7B with $1.5B manufacturing optimisation (sec 2.4). Anchor 0.70; peer comparison (general knowledge): a 20+ Phase 3 start year is clearly above the median large pharma.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Q3 revenue $16.58B vs $16.65B (flat)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-0.4% YoY; consensus not used; no guided-range breach."
+   },
+   {
+    "n": 2,
+    "bullet": "Q3 adj. EPS $0.87 vs $0.87",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Flat YoY."
+   },
+   {
+    "n": 3,
+    "bullet": "Q3 GAAP EPS $0.56 vs $0.62; net income -8%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-9% YoY."
+   },
+   {
+    "n": 4,
+    "bullet": "Revenue ex Comirnaty/Paxlovid +7% op.; launched/acquired +32%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact +7% <20%."
+   },
+   {
+    "n": 5,
+    "bullet": "Eliquis +$513M (+25%) and other products",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+25% YoY on a large base."
+   },
+   {
+    "n": 6,
+    "bullet": "Paxlovid -$771M (-63%); Comirnaty -29%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-63% YoY; base >1% of revenue."
+   },
+   {
+    "n": 7,
+    "bullet": "Q3 R&D $3.0B +18%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+18% <20%."
+   },
+   {
+    "n": 8,
+    "bullet": "Adj. gross margin 77%; adj. op margin 36% vs 35.3%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact has no comparison."
+   },
+   {
+    "n": 9,
+    "bullet": "Nine-month revenue $46.1B (+2%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Nine-month (not annual) cumulative figure, counted; +2%."
+   },
+   {
+    "n": 10,
+    "bullet": "FY2026 guidance raised (revenue $62-64B, EPS $2.95-3.05)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance raised."
+   },
+   {
+    "n": 11,
+    "bullet": "Operating cash flow $8.8B YTD; dividends; leverage 2.6x",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No YoY or guidance comparison."
+   },
+   {
+    "n": 12,
+    "bullet": "Stock ended ~$30.11 vs $30.82",
+    "counted": false,
+    "skip_reason": "b: share price is a market (environment) quantity",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 13,
+    "bullet": "Pipeline: Elrexfio Ph3 met PFS; Litfulo; Tukysa approved; Lyme MAA",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "1",
+    "reason": "New event: Phase 3 success / approvals that did not exist in the previous tau."
+   },
+   {
+    "n": 14,
+    "bullet": "FY2027 guidance revenue $58-61B, EPS $2.70-2.90",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Routine annual initial guidance; implied -5.6%/-6.7% <20%; consensus not a comparison."
+   },
+   {
+    "n": 15,
+    "bullet": "2027 SI&A, R&D, tax, FX guidance",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Routine guidance detail."
+   },
+   {
+    "n": 16,
+    "bullet": "LOE hit ~$5.0B 2027, $7.5B 2028; GM mid-70s",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Disclosure of expected impact; not a new event; no >=20% change on a comparison."
+   },
+   {
+    "n": 17,
+    "bullet": "2026 EPS guide reaffirmed incl. $0.05 Starna",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact is a reaffirmation (routine update)."
+   },
+   {
+    "n": 18,
+    "bullet": "Stock fell 4-5%; analyst target cuts",
+    "counted": false,
+    "skip_reason": "b: market/analyst actions",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 19,
+    "bullet": "Trend: Q4 2025",
+    "counted": false,
+    "skip_reason": "a",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 20,
+    "bullet": "Trend: Q1 2026",
+    "counted": false,
+    "skip_reason": "a",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 21,
+    "bullet": "Trend: Q2 2026",
+    "counted": false,
+    "skip_reason": "a",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 22,
+    "bullet": "Trend: Q3 2026",
+    "counted": false,
+    "skip_reason": "c: restates bullets 1-2",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 23,
+    "bullet": "Trend: launched/acquired growth Q1-Q3",
+    "counted": false,
+    "skip_reason": "a/c: first fact Q1; Q3 figure restates bullet 4",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 24,
+    "bullet": "Trend: FY2026 revenue guidance revisions",
+    "counted": false,
+    "skip_reason": "c: restates bullet 10",
+    "class": "",
+    "test": "",
+    "reason": ""
+   }
+  ],
+  "phi": 0.25,
+  "n_claims": 16,
+  "seals": {
+   "s1": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Sec 6 tensions all carry a stated priority rule: dividend held at $0.43 with no buybacks and leverage below 3x (sec 2.7); cost savings partly reinvested ($500M to R&D, sec 2.4); bolt-ons preferred with ~$6B capacity after large deals (sec 2.6). No unresolved conflict evidenced; 1.00 not evidenced (dividend sustainability questioned on call)."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "No unit, labour or partner misalignment in sec 6-7; Blackstone co-funding stated by management not to reflect doubt (sec 6). No positive pay-to-goal evidence."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Critical dependency in sec 5-6 not measured or hedged: 'continuous erosion' in ex-US pricing is unquantified and return-to-growth depends on approval of an unproven obesity asset by 2028, hedged only financially (Blackstone up to $1.5B) (sec 6). LOE, IRA and FX are quantified. Seagen decision predates the 8-tau window, so 0.25 not applied."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Late correction in last 8 tau: Seagen-era asset values corrected via $4.4B (Q4 2025) and $4.3B (Q2 2026) impairments about two years after the Dec 2023 deal; COVID-demand cost reset running since 2023, raised to $9.7B only in Aug 2026 (sec 7). Not 0.25: guidance and pipeline deviations corrected."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Obesity entry and China-sourced assets (Innovent, Starna) are deliberate and explained ('a deliberate investment', sec 2.5; bolt-on policy, sec 2.6); no stakes in customers or unplanned diversification in sec 6-7."
+   }
+  },
+  "omega_q": 0.65,
+  "mvs_pass": true,
+  "omega_eff": 0.65,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "US pricing policy and revenue base",
+     "evidence": "IRA negotiated prices for Ibrance/Xtandi from Jan 2027; MFN agreement (sec 2.8, 8)"
+    },
+    {
+     "between": "large-deal history and earnings",
+     "evidence": "$4.4B and $4.3B Seagen impairments (sec 7)"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Return to growth toward end of decade (sec 2.1)",
+     "hidden_prerequisite": "Berobenatide approval by 2028 and obesity market share vs Novo/Lilly",
+     "evidence": "First approval targeted 2028; dilutive through 2030 (sec 2.5, 5.5)"
+    },
+    {
+     "commitment": "Dividend maintained through LOE (sec 2.7)",
+     "hidden_prerequisite": "EBITDA holding enough to keep leverage below 3x through the 2028 trough",
+     "evidence": "Leverage 2.6x, margins eroding 2028 (sec 3, 6)"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "US drug-pricing regime shift (MFN deals covering 89% of branded market, TrumpRx), IRA negotiated prices from Jan 2027, Eliquis ex-US exclusivity ended, obesity competition and FX (sec 8). These are major shifts touching the core revenue base, beyond ordinary policy change; not crisis."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Leverage 2.6x vs 2.7x target and 3x ceiling, $8.8B 9-month OCF, ~$6B BD capacity (sec 3, 2.6): buffers exist but are not ample enough to absorb the LOE trough without trade-offs (no buybacks, dividend held flat rather than grown, sec 2.6-2.7); no commitment evidently cut for lack of capacity."
+  },
+  "gamma": 0.5,
+  "theta": 0.65,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Hi",
+   "Omega": "Hi"
+  },
+  "edge_axes": [
+   "D"
+  ],
+  "state": "Emergent: Controlled Outcome or Laminar Emergence",
+  "state_set": [
+   "Emergent: Controlled Outcome or Laminar Emergence",
+   "Optimized Stagnation"
+  ],
+  "confidence": 0.5,
+  "hardest_judgment": "D = 0.50 exactly at the High cut: Pfizer's mix (specialty growth, LOE run-off, COVID, vaccines, obesity) is diverse but typical of big pharma, so it sits on the D Edge and the state could be Optimized Stagnation."
+ },
+ {
+  "system": "disney",
+  "D": 0.7,
+  "D_evidence": "Several distinct logics at material scale: Experiences (parks, cruise, consumer products; capital-intensive physical, $11.2B FY26 OI, ~57% of segment OI), SVOD subscription streaming ($824M Q4 OI), Sports/ESPN (rights and affiliate fees, $3.4B affiliate fees in Q4), linear networks folded into a vMVPD with ~70% of Fubo, and studios/content sales (sec 1, 3). Anchor 0.70; peer comparison (general knowledge): most media peers (Netflix, Paramount, WBD) lack a parks/cruise business, so Disney is clearly more divergent than the median.",
+  "over_divergence": false,
+  "Delta": 0.7,
+  "Delta_evidence": "Disney+/Hulu one-app launch from Dec 2026 folding in live TV (sec 2.7); ESPN DTC and first Super Bowl with Disney+ streaming in 55 markets (sec 2.9); free tier under exploration and HBO Max bundle (sec 2.8); Fubo/Hulu Live merger (sec 1); ~$8.7B capex parks programme (sec 3); $3B run-rate savings programme (sec 2.4); new CEO priorities (sec 2.1); slate incl. Toy Story 5 and Avengers: Doomsday (sec 8). Anchor 0.70; peer comparison (general knowledge): more live distinct threads than the median media company.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Q4 revenue $25.9B vs $22.5B (+16%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+16% YoY <20%; consensus not used."
+   },
+   {
+    "n": 2,
+    "bullet": "Adj. EPS $1.77 vs $1.11 (+59%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+59% YoY."
+   },
+   {
+    "n": 3,
+    "bullet": "GAAP diluted EPS $1.51 vs $0.73",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+107% YoY."
+   },
+   {
+    "n": 4,
+    "bullet": "Restructuring/impairment $317M vs $382M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-17% YoY; base ~1.2% of revenue."
+   },
+   {
+    "n": 5,
+    "bullet": "Total segment OI $4,970M vs $3,480M (+43%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+43% YoY."
+   },
+   {
+    "n": 6,
+    "bullet": "Entertainment revenue $11.9B vs $10.2B; OI +92%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact revenue +16.5%."
+   },
+   {
+    "n": 7,
+    "bullet": "SVOD OI $824M vs $402M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+105% YoY."
+   },
+   {
+    "n": 8,
+    "bullet": "Sports revenue $4.6B vs $4.0B; OI +53%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact revenue +15.9%."
+   },
+   {
+    "n": 9,
+    "bullet": "Experiences revenue $10.1B vs $8.8B; OI +20%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact revenue +15.3%."
+   },
+   {
+    "n": 10,
+    "bullet": "Parks attendance: sources disagree (+11% vs +3%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact +11% <20%; disputed."
+   },
+   {
+    "n": 11,
+    "bullet": "Cash from operations $6,755M vs $4,474M; FCF $4.8B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+51% YoY."
+   },
+   {
+    "n": 12,
+    "bullet": "FY26 capex $8.7B vs $8.0B; buybacks $9.0B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Annual total but adds facts absent from quarterly bullets; +8.4%."
+   },
+   {
+    "n": 13,
+    "bullet": "Borrowings $7.3B current + $37.1B LT vs $6.7B/$35.3B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "~+6% YoY."
+   },
+   {
+    "n": 14,
+    "bullet": "Shanghai/HK pressure into FY27; WDW bookings pacing up",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Qualitative management outlook; no new event."
+   },
+   {
+    "n": 15,
+    "bullet": "Share price $129.72",
+    "counted": false,
+    "skip_reason": "b: market price",
+    "class": "",
+    "test": "",
+    "reason": ""
+   }
+  ],
+  "phi": 0.357,
+  "n_claims": 14,
+  "seals": {
+   "s1": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Unresolved non-core conflict: FY26 buybacks plus dividends ($11.6B) exceeded free cash flow ($10.6B) while borrowings rose to ~$44.5B and capex runs ~$9B, with no stated priority rule (sec 6, 5.7); streaming-margin target vs free tier and HBO Max bundle (sec 6). The cost-cut vs storytelling tension has a stated rule (savings mostly reinvested, sec 2.4), so no core conflict evidenced."
+   },
+   "s2": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Material partner conflict below top leadership, unresolved: Disney competes with the distributors that carry ABC/ESPN via ~70% Fubo and Hulu Live; DirecTV and EchoStar objected; the YouTube TV blackout cost ~$110M OI before a deal (sec 6, 7). Top-level transition was orderly (sec 4.6), so not 0.25."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Critical dependency named in sec 6 neither measured nor hedged: FCC review of eight ABC-owned station licences remains open with no resolution as of 20 Dec 2026 (sec 7, 8); Shanghai/HK consumer pressure acknowledged but not quantified (sec 3). No decision shown to rest on wrong information, so not 0.25."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Correction only after external force in last 8 tau: Venu Sports abandoned after court injunction, Fubo litigation then resolved via the Hulu Live/Fubo merger (sec 7). YouTube TV dispute and Sports OI decline were corrected within 4 tau, so not 0.25."
+   },
+   "s5": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Blurred boundary in one area: ~70% stake in Fubo, a distributor merged with Hulu Live, plus a bundle with competitor HBO Max and linear networks now combined with the vMVPD for disclosure (sec 1, 5.4, 6) - the instrument's 'large stakes in customers or partners' case."
+   }
+  },
+  "omega_q": 0.5,
+  "mvs_pass": true,
+  "omega_eff": 0.5,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "capital return and balance sheet",
+     "evidence": "Buybacks+dividends $11.6B > FCF $10.6B; borrowings up ~$2.5B (sec 5.7, 6)"
+    },
+    {
+     "between": "disclosure and measurement of weakest/strongest units",
+     "evidence": "Linear folded into broader segments; SVOD profit disclosure ends Q1 FY27 (sec 5.4)"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "ABC/linear distribution and sports rights as growth drivers (sec 2.9)",
+     "hidden_prerequisite": "FCC licence renewals for eight ABC stations",
+     "evidence": "FCC early renewal order 28 Apr 2026, unresolved (sec 8)"
+    },
+    {
+     "commitment": "Experiences high-single-digit OI growth (sec 2.3)",
+     "hidden_prerequisite": "US and Asian consumer spending holding",
+     "evidence": "Shanghai/HK pressure into FY27; 2022 41% drawdown precedent (sec 3, 8)"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "normal",
+   "value": 0.3,
+   "evidence": "Ordinary competition and policy change: distribution fights (YouTube TV), Asian park softness, mixed ad categories, tariffs with no meaningful full-year effect (~$100M refunds) (sec 8). The FCC licence review is a political/policy pressure but has not affected the core financially."
+  },
+  "alpha_hat": {
+   "value": 1.25,
+   "evidence": "FY26 FCF $10.6B, buybacks raised to $9B and guided again for FY27, dividend raised 33% to $2.00 (sec 2.10, 3); no commitment cut or deferred."
+  },
+  "gamma": 0.24,
+  "theta": 0.625,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Hi",
+   "Omega": "Hi"
+  },
+  "edge_axes": [
+   "Omega"
+  ],
+  "state": "Emergent: Controlled Outcome or Laminar Emergence",
+  "state_set": [
+   "Emergent: Controlled Outcome or Laminar Emergence",
+   "Novel Outcome"
+  ],
+  "confidence": 0.5,
+  "hardest_judgment": "Seal 2 at 0.50 for the structural distributor conflict: the YouTube TV dispute was settled, so a scorer could call the misalignment resolved (0.75); with Omega_Q at exactly 0.50 the Omega axis is on the Edge either way."
+ },
+ {
+  "system": "nike",
+  "D": 0.3,
+  "D_evidence": "Mostly one logic (brand-led athletic footwear/apparel): Nike Brand $45.2B of $46.4B FY26 revenue, Converse $1.2B; channels (wholesale $27.5B, Direct $17.7B) and categories (Performance Sports, Sportswear, Jordan) are variants of the same model (sec 1, 3). Anchor 0.30; peer comparison (general knowledge): multi-brand peers (VF, Anta) are more divergent.",
+  "over_divergence": false,
+  "Delta": 0.5,
+  "Delta_evidence": "Live Threads: Pace restructuring ($2.5B savings, $1.3B charges, sec 2.5); Full Stride Ahead/FY2031 framework with five Performance Sports and 23 priority countries (sec 2.3-2.4); China online reset (2,000 points of sale to five, Tmall closes 29 Dec 2026, sec 2.7); three-geography reorganisation and Bengaluru campus (sec 2.9); Sportswear/Jordan order cancellations and stock take-backs (sec 2.6); AI/data under FAST (sec 2.2). But many Threads are cleanup or cost actions and legacy Sportswear (Dunk -~50%) is running off. Anchor 0.50; peer comparison (general knowledge): about the median apparel/footwear company.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Revenue $11.0B, -11% vs $12.43B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Continues the declining YoY trend (-4% prior); <20%; consensus not used."
+   },
+   {
+    "n": 2,
+    "bullet": "Diluted EPS $0.37 vs $0.53 (-30%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-30% YoY."
+   },
+   {
+    "n": 3,
+    "bullet": "Gross margin 40.8% vs 40.6%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+0.2pp."
+   },
+   {
+    "n": 4,
+    "bullet": "Operating income $820M (-18%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-18% <20%."
+   },
+   {
+    "n": 5,
+    "bullet": "Effective tax rate 31.5% vs 20.7%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+10.8pp >=3pp."
+   },
+   {
+    "n": 6,
+    "bullet": "S&A $3.7B (-9%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-9%."
+   },
+   {
+    "n": 7,
+    "bullet": "Nike Brand $10.8B (-11%); wholesale -12%; Direct -9%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-11%."
+   },
+   {
+    "n": 8,
+    "bullet": "Greater China -29% reported to ~$1.01B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "-29% YoY."
+   },
+   {
+    "n": 9,
+    "bullet": "North America -8% to $5.21B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-8%."
+   },
+   {
+    "n": 10,
+    "bullet": "Sportswear -16%, Jordan -13%, Performance -1%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-16% <20%."
+   },
+   {
+    "n": 11,
+    "bullet": "Inventories $7.5B (-3%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-3%."
+   },
+   {
+    "n": 12,
+    "bullet": "Cash $7.1B, down $1.3B in quarter",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No YoY or guidance comparison."
+   },
+   {
+    "n": 13,
+    "bullet": "Dividends ~$617M; no repurchases",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison."
+   },
+   {
+    "n": 14,
+    "bullet": "FY27 guidance reaffirmed",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Reaffirmation is a routine guidance update."
+   },
+   {
+    "n": 15,
+    "bullet": "No Q3 guidance; port delays 'several hundred million' revenue",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Absence of a quarterly guide is not a withdrawal of guidance previously given; no comparison."
+   },
+   {
+    "n": 16,
+    "bullet": "Stock after-hours $33.27 (-2.2%)",
+    "counted": false,
+    "skip_reason": "b: market price",
+    "class": "",
+    "test": "",
+    "reason": ""
+   }
+  ],
+  "phi": 0.2,
+  "n_claims": 15,
+  "seals": {
+   "s1": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Unresolved non-core conflict: Pace cost cuts and demand creation -10% in Q2 vs growth investment, with marketing 'will not be linear' (Denton) and Citi calling it a cost-cutting story (sec 6). The core revenue-vs-margin and China scale-vs-premium tensions have a stated priority rule ('quality of revenue over volume', sec 2.6-2.8), so 0.25 not evidenced."
+   },
+   "s2": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Material misalignment with retail partners below top leadership: China partners barred from online sales from 1 Jan 2027 (Topsports shares fell), Sportswear/Jordan orders cancelled and stock taken back, wholesale -12% (sec 2.6-2.7, 3, 6). CFO replaced without stated reason (sec 1) is not evidence of top-level misalignment harming execution."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Critical dependencies in sec 5-6 not hedged: IEEPA refund collection (~$300M of $986M collected by 31 May), Section 301 regime under two CIT suits, port congestion costing 'several hundred million dollars' (sec 6, 3). Sportswear sell-through forecasts proved wrong but correction is in progress, so 0.25 not applied."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Late correction in last 8 tau: Direct-first strategy reversed by 'Win Now'; Dunk/Sportswear overexposure being corrected but aged inventory still in channel ('correction still in progress, not complete'); Hill's Q1 FY27 warning followed by a larger Q2 decline (sec 7). Corrections are active, so not scored as failure (0.25)."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Scope narrowing is deliberate and explained: five Performance Sports, 23 priority countries driving >90% of growth (sec 2.3); no stakes in partners or unplanned diversification in sec 6-7. Repeated reorganisation prevents 1.00."
+   }
+  },
+  "omega_q": 0.55,
+  "mvs_pass": true,
+  "omega_eff": 0.55,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "tariff regime and margin/consumer pricing",
+     "evidence": "Incremental tariffs >$1B; consumer class action over tariff price rises and refunds (sec 6, 8)"
+    },
+    {
+     "between": "China channel reset and China revenue",
+     "evidence": "China -29%, wholesale -42% c-n; deferred-tax valuation allowance (sec 3, 5.3)"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "FY2031 framework: +$5B revenue, 12-14% margin (sec 2.4)",
+     "hidden_prerequisite": "Revenue regrowth from a deliberately reduced base while demand creation is cut",
+     "evidence": "Sec 6 first bullet; revenue -11% in Q2"
+    },
+    {
+     "commitment": "China premium reset (sec 2.7)",
+     "hidden_prerequisite": "Consumers following Nike to five official online points of sale despite Anta/domestic competition",
+     "evidence": "Sec 6, 8"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "Major shifts affecting the core: tariff regime replaced (IEEPA struck, Section 301 from 24 Jul 2026, >$1B incremental tariffs), share gains by Adidas and On, intensifying China competition, promotional North America and port congestion (sec 8)."
+  },
+  "alpha_hat": {
+   "value": 1.0,
+   "evidence": "Cash $7.1B and dividend maintained ($617M/qtr) but cash falling from $9.0B and repurchases near zero ($123M of the $18B programme in FY26) (sec 1, 3); no section-2 commitment explicitly cut, but buffers are being drawn down rather than absorbing pressure freely."
+  },
+  "gamma": 0.5,
+  "theta": 0.55,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Hi",
+   "Omega": "Hi"
+  },
+  "edge_axes": [
+   "Delta",
+   "Omega"
+  ],
+  "state": "Optimized Stagnation",
+  "state_set": [
+   "Optimized Stagnation",
+   "Stable Equilibrium",
+   "Entropic Dissolution",
+   "Baseline Decay"
+  ],
+  "confidence": 0.45,
+  "hardest_judgment": "Delta = 0.50: Nike has many live initiatives but most are restructuring or run-off of legacy Sportswear rather than new product; this sits on the Edge and, with Omega_Q 0.55 also on the Edge, the state set spans four states."
+ },
+ {
+  "system": "turkey",
+  "D": 0.5,
+  "D_evidence": "Components with distinct logics at material scale: CBRT monetary tightening (36% repo, 39% effective funding, auction suspensions), heavy FX/gold intervention and reserve management (USD 56bn loss since Sep), macroprudential loan caps and ALAIC, and Treasury fiscal policy that raises primary spending to 21% of GDP and defence +229% while claiming to support disinflation (sec 1, 3, 6). Anchor 0.50; peer comparison (general knowledge): EM stabilisation programmes typically combine monetary, fiscal, macroprudential and incomes policy, so this is about median divergence.",
+  "over_divergence": false,
+  "Delta": 0.7,
+  "Delta_evidence": "Instruments in force: one-week repo rate and corridor (36%/39%/34.5%), repo-auction suspension from 26 Nov, reserve-requirement remuneration raised to 90%, lira loan-growth caps (changed several times), ALAIC limit raised to TRY 750bn, FX and gold swaps, liquidity bills, interim targets 21/13.5/9%, MTP 2027-29, fuel-tax sliding scale, spending-restraint circular, order to liquidate 131 funds, minimum-wage process (sec 1, 2, 3, 6, 7). Anchor 0.70; peer comparison (general knowledge): more live instruments than a median EM programme.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Nov CPI annual 30.08%, up 0.31pp from Oct",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Node targets inflation so (b) does not apply; rise continues Oct's slight rise (not a reversal vs comparison period); 30% is not a stated target or limit; <3pp."
+   },
+   {
+    "n": 2,
+    "bullet": "Nov core B 28.17% (-0.29pp), C 27.92%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "<3pp change."
+   },
+   {
+    "n": 3,
+    "bullet": "Nov services 36.21%, core goods, energy, food, PPI",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "<3pp change."
+   },
+   {
+    "n": 4,
+    "bullet": "Oct annual CPI 29.8% (Governor); underlying 23.7%",
+    "counted": false,
+    "skip_reason": "c: October CPI already stated in bullet 1",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 5,
+    "bullet": "Sep CPI 29.73% from 31.51%; first sub-30% in 57 months",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Sep is in the latest reported quarter (Q3); -1.78pp vs Aug, continuing decline; round-number crossing is not a stated target/limit."
+   },
+   {
+    "n": 6,
+    "bullet": "Trend annual CPI Jan-Nov 2026",
+    "counted": false,
+    "skip_reason": "a: first fact (Jan) outside current tau; rest restates",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 7,
+    "bullet": "MPC 10 Dec: repo held at 36%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Hold; no regime change."
+   },
+   {
+    "n": 8,
+    "bullet": "26-27 Nov: one-week repo auctions suspended; reserve remuneration to 90%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "1",
+    "reason": "Policy regime change: auction suspension makes the 39% overnight rate the effective rate."
+   },
+   {
+    "n": 9,
+    "bullet": "Net FX reserves ex-swaps -USD 112m, first negative since May 2024",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Threshold crossing: reserves (a Node-controlled indicator) turned negative."
+   },
+   {
+    "n": 10,
+    "bullet": "Gross reserves USD 140.2bn week to 4 Dec (+2.6% w/w)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Only week-on-week comparison."
+   },
+   {
+    "n": 11,
+    "bullet": "Reserve comparison Feb-Nov 2026",
+    "counted": false,
+    "skip_reason": "a/c: first fact 27 Feb outside tau; Nov figure restates bullet 9",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 12,
+    "bullet": "Q3 GDP +3.0% y/y",
+    "counted": false,
+    "skip_reason": "b: macro data not targeted/controlled by the Node",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 13,
+    "bullet": "Nov manufacturing PMI 46.8",
+    "counted": false,
+    "skip_reason": "b: macro data",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 14,
+    "bullet": "Q3 unemployment 8.1%",
+    "counted": false,
+    "skip_reason": "b: macro data",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 15,
+    "bullet": "Oct current account surplus USD 1.04bn",
+    "counted": false,
+    "skip_reason": "b: macro data not controlled by the Node",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 16,
+    "bullet": "Nov budget surplus TRY 143.7bn; Jan-Nov deficit TRY 2.18tn",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Treasury controls the budget; first fact has no comparison (nominal series with >10% inflation in any case)."
+   },
+   {
+    "n": 17,
+    "bullet": "CBRT Market Participants Survey expectations",
+    "counted": false,
+    "skip_reason": "b: subject is market participants' expectations",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 18,
+    "bullet": "Garanti BBVA expectations",
+    "counted": false,
+    "skip_reason": "b: market/household expectations",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 19,
+    "bullet": "Lira depreciation held near 1.8%/month",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "CBRT-managed path; no comparison."
+   }
+  ],
+  "phi": 0.2,
+  "n_claims": 10,
+  "seals": {
+   "s1": {
+    "low": 0.25,
+    "high": 0.25,
+    "score": 0.25,
+    "contested": false,
+    "evidence": "Unresolved conflict touching the policy anchor (5% target/disinflation): MTP raises primary spending to 21% of GDP from 19.7%, defence +229%, 2027 deficit 3.5% vs 3.1%, Moody's expects growth 'on fiscal stimulus', while \u015eim\u015fek says fiscal policy supports disinflation (sec 6); minimum-wage scenarios of 25-35% vs a 21% end-2027 target, undecided (sec 6). Not 0.00: the 5% medium-term target and tight stance are reaffirmed (sec 2.1)."
+   },
+   "s2": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Material unresolved misalignment below top leadership: T\u00fcrk-\u0130\u015f, the largest union confederation, is boycotting the minimum-wage commission and demanding TRY 46,000 net (sec 6). Political interference is environment per the declaration; no direct evidence of Node top-level misalignment harming execution."
+   },
+   "s3": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Critical dependency not measured or hedged: gold is ~USD 86bn of USD 137bn gross reserves and a gold-price fall cut reserves USD 5.3bn in a week (sec 8); oil/Hormuz assumptions; the forecast confidence band was suspended and risks are now described qualitatively (sec 7). Earlier wrong-path forecasts were acknowledged and re-based, so 0.25 not applied."
+   },
+   "s4": {
+    "low": 0.25,
+    "high": 0.25,
+    "score": 0.25,
+    "contested": false,
+    "evidence": "Two known deviations uncorrected in last 8 tau: disinflation stalled all year (annual CPI ~30-32% Jan-Nov; \u015eim\u015fek: 'largely stalled'), handled by re-basing targets (2026 16% -> 24% -> 28% -> 29.5%; 2027 9% -> 21%) rather than correction; inflation expectations still rising (end-2027 23.6%, 24-month 18.58%) (sec 3, 5, 7). The Nov auction suspension came after reserves turned negative (external force)."
+   },
+   "s5": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Blurred operating boundary in one area: headline policy rate (36%) decoupled from the effective funding rate (39%) by repeated auction suspensions; loan-growth caps changed several times; forecast range suspended (sec 3, 6, 7). Programme scope itself (disinflation via CBRT+Treasury) is not redefined, so not 0.25."
+   }
+  },
+  "omega_q": 0.4,
+  "mvs_pass": false,
+  "omega_eff": 0.4,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "fiscal policy and disinflation anchor",
+     "evidence": "Primary spending to 21% of GDP, defence +229%, fuel-tax cushion lifting deficit ~0.5pp (sec 6)"
+    },
+    {
+     "between": "reserve stock and global gold/flows",
+     "evidence": "Gold price fall -USD 5.3bn in a week; foreign outflow USD 1.6bn; carry trade USD 65.3bn -> 46bn (sec 8)"
+    },
+    {
+     "between": "headline and effective policy rate",
+     "evidence": "36% headline vs 39% effective after 26 Nov (sec 6)"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "21% end-2027 interim target (sec 2.2, 2.9)",
+     "hidden_prerequisite": "Minimum-wage settlement near the target and fiscal restraint ahead of 2028 elections",
+     "evidence": "Wage scenarios 25-35%; Moody's on elections (sec 6)"
+    },
+    {
+     "commitment": "Forecasts assume policy coordination holds (sec 2.6)",
+     "hidden_prerequisite": "Presidency not overriding monetary policy",
+     "evidence": "Fitch cites past political interference (sec 6)"
+    },
+    {
+     "commitment": "War shock treated as temporary (sec 2.7)",
+     "hidden_prerequisite": "Oil and Hormuz normalising",
+     "evidence": "Energy +43% since Feb; CBRT attributes ~7pp of 2026 inflation to war (sec 6, 8)"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "US-Israeli war with Iran from Mar 2026, oil shock, capital flight, USD 44.3bn reserve sales by 30 Mar, global risk aversion and gold-price falls (sec 8). Major shifts affecting the core; not 'crisis' because no source says programme abandonment or solvency is openly in question (ratings stable, sec 4.7)."
+  },
+  "alpha_hat": {
+   "value": 0.75,
+   "evidence": "Commitments deferred for lack of capacity: single-digit inflation pushed to 2029, 2027 target re-based from 9% to 21%, forecast band suspended, rate-easing path reversed via auction suspension as net reserves ex-swaps hit -USD 112m (sec 2.2, 3, 5.1, 7)."
+  },
+  "gamma": 0.667,
+  "theta": 0.3,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Hi",
+   "Omega": "Lo"
+  },
+  "edge_axes": [
+   "D",
+   "rupture"
+  ],
+  "state": "Novel Outcome",
+  "state_set": [
+   "Novel Outcome",
+   "Entropic Dissolution"
+  ],
+  "confidence": 0.55,
+  "hardest_judgment": "Seal 4 at 0.25 vs 0.50: the authorities did act (auction suspensions, FX sales), but the disinflation deviation was met mainly by re-basing targets and remains uncorrected after ~4 tau; this moves Omega_Q from 0.45 to 0.40 and also bears on the rupture Edge (theta 0.30 vs phi 0.20)."
+ },
+ {
+  "system": "walmart",
+  "D": 0.6,
+  "D_evidence": "Distinct logics at material scale beyond store retail: advertising (US +37%, Walmart Connect, Vizio), third-party marketplace (+49%), membership (+17%, $120 bundle), fulfillment services, and International incl. Flipkart and fintech PhonePe preparing a $12-15B IPO (sec 1, 3, 6), alongside EDLP stores and Sam's Club warehouse model. Anchor between 0.50 and 0.70; peer comparison (general knowledge): more divergent than median retailers (Target, Kroger, Costco), less than Amazon.",
+  "over_divergence": false,
+  "Delta": 0.7,
+  "Delta_evidence": "Live Threads: US eCommerce (+23%, 11th quarter >20%), marketplace, Walmart Connect advertising, new $120 Walmart+/Sam's Club Plus bundle, Sparky AI assistant (+35% AOV), OpenAI ChatGPT checkout, sub-3-hour store-fulfilled delivery (37% of orders), automation capex +$4B, 11,000+ rollbacks, Flipkart breakeven drive and CEO change, PhonePe IPO, $30B buyback (sec 2, 3, 6, 8). Anchor 0.70; peer comparison (general knowledge): clearly richer than the median large retailer.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Revenue $188.8B +5.2% (+4.5% cc)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+5.2% YoY; consensus not used."
+   },
+   {
+    "n": 2,
+    "bullet": "Adj. EPS $0.65 vs Q3 guide $0.62-0.64",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Result above the Node's own guided range."
+   },
+   {
+    "n": 3,
+    "bullet": "Consolidated operating income +16% to ~$7.8B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+16% <20%."
+   },
+   {
+    "n": 4,
+    "bullet": "US comps +2.9% vs +2.6% Q2 and +4.1% Q1",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Reversal vs the period the bullet compares with: comp growth turned up after declining Q1 -> Q2."
+   },
+   {
+    "n": 5,
+    "bullet": "Health and wellness comp decline; 800bp MFP hit",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No YoY metric comparison for the first fact."
+   },
+   {
+    "n": 6,
+    "bullet": "Walmart US net sales +3.6% to $125B; OI +9%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+3.6%."
+   },
+   {
+    "n": 7,
+    "bullet": "US eCommerce +23%, 11th quarter >20%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "Mechanical: +23% YoY >=20% (although steady)."
+   },
+   {
+    "n": 8,
+    "bullet": "Global eCommerce +17% vs +23% Q2",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Continued deceleration; <20%."
+   },
+   {
+    "n": 9,
+    "bullet": "US advertising +37%; global +25%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+37% YoY."
+   },
+   {
+    "n": 10,
+    "bullet": "Global membership fee revenue +17%; bundle launched",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact +17% <20%."
+   },
+   {
+    "n": 11,
+    "bullet": "Sam's Club comps +4.9%; OI -15.8%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Comps continue rising trend; <20%."
+   },
+   {
+    "n": 12,
+    "bullet": "International net sales +7% ($35.9B)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+7%."
+   },
+   {
+    "n": 13,
+    "bullet": "Nine-month FCF $6.8B, down $2.0B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "Nine-month cumulative figure adds a fact not in quarterly bullets; -23% YoY on a base above 1% of revenue."
+   },
+   {
+    "n": 14,
+    "bullet": "FY27 guidance raised",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Guidance raised."
+   },
+   {
+    "n": 15,
+    "bullet": "Shares ~$126.67; analyst targets; valuation",
+    "counted": false,
+    "skip_reason": "b: market price",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 16,
+    "bullet": "Prior quarter: Q2 FY27",
+    "counted": false,
+    "skip_reason": "a",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 17,
+    "bullet": "Prior quarter: Q1 FY27",
+    "counted": false,
+    "skip_reason": "a",
+    "class": "",
+    "test": "",
+    "reason": ""
+   },
+   {
+    "n": 18,
+    "bullet": "Prior quarter: Q4 FY26",
+    "counted": false,
+    "skip_reason": "a",
+    "class": "",
+    "test": "",
+    "reason": ""
+   }
+  ],
+  "phi": 0.429,
+  "n_claims": 14,
+  "seals": {
+   "s1": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Unresolved non-core conflict: shareholder returns vs automation/AI capex - buybacks $7.8B over nine months exceeded FCF $6.8B as capex rose $4B, with no stated priority rule (sec 5.3, 6). The core price-investment vs margin tension has a stated rationale (refund-funded rollbacks, 'cumulative' benefit) and Q3 shows both delivered (adj. OI +5.5% vs sales +4.5%), so 0.25 not evidenced."
+   },
+   "s2": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Flipkart/PhonePe IPO vs breakeven tension was settled by a Walmart decision (defer IPO, breakeven first) and a Flipkart CEO change (sec 6, 7); Spark Driver pay issue settled Feb 2026. No unresolved misalignment evidenced; no pay-to-goal evidence for 1.00."
+   },
+   "s3": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "contested": false,
+    "evidence": "Dependencies named in sec 5-6 are measured: MFP drag quantified (100 -> 125bp; 800bp in H&W), fuel cost >$2B for FY27, tariff refunds ~$2.9B identified as one-time, bundle drag dated to Q3 FY28 (sec 3, 6). No decision shown to rest on wrong information."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Correction only after external force in last 8 tau: Spark Driver pay practices fixed via a $100M FTC/11-state judgment, 'a regulator-driven fix, not self-detected' (sec 7). Pharmacy-drag and fuel deviations were corrected within 4 tau."
+   },
+   "s5": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "contested": false,
+    "evidence": "Blurred boundary in one area: equity investment in automation partner Symbotic produced markdowns that cut GAAP EPS 19.5% (sec 3, 5.2), the instrument's 'large stakes in partners' case. Expansion into ads/membership/fintech is otherwise deliberate and explained (sec 2.4, 2.8)."
+   }
+  },
+  "omega_q": 0.6,
+  "mvs_pass": true,
+  "omega_eff": 0.6,
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "one-time tariff refunds and price investment",
+     "evidence": "11,000+ rollbacks funded by refunds; senators press for pass-through (sec 6)"
+    },
+    {
+     "between": "equity investments and reported earnings",
+     "evidence": "GAAP EPS -19.5% on equity-investment losses (sec 3)"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Operating income outgrows sales (sec 2.5)",
+     "hidden_prerequisite": "Ad/marketplace growth staying high as refunds end",
+     "evidence": "Global ad growth decelerated 38% -> 25% (sec 3)"
+    },
+    {
+     "commitment": "Price leadership for stretched households (sec 2.1)",
+     "hidden_prerequisite": "Affluent-household share gains persisting",
+     "evidence": "Share gains driven by >$100k households; low-income wallets stretched (sec 4.4, 5.7)"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "normal",
+   "value": 0.3,
+   "evidence": "Ordinary competition and policy change: tariff ruling and refunds, fuel spike in spring then -8.6% in Nov, softening consumer, MFP drug-price drag, Fed hike (unverified) (sec 8). Walmart raised guidance twice, so core not hit by a major shift."
+  },
+  "alpha_hat": {
+   "value": 1.25,
+   "evidence": "Operating cash flow $41.6B (FY26), guidance raised twice, ~$175M fuel cost absorbed without passing on, $30B buyback and 53rd dividend increase (sec 1, 2.9, 3, 7). No commitment cut for lack of capacity."
+  },
+  "gamma": 0.24,
+  "theta": 0.75,
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Hi",
+   "Omega": "Hi"
+  },
+  "edge_axes": [],
+  "state": "Emergent: Controlled Outcome or Laminar Emergence",
+  "state_set": [
+   "Emergent: Controlled Outcome or Laminar Emergence"
+  ],
+  "confidence": 0.55,
+  "hardest_judgment": "Claim 4 (US comps +2.9% vs +2.6%) classified novel as a reversal because the bullet itself compares with Q2 and Q1; read more strictly as a small YoY rate with no sign change it would be routine, moving phi from 0.429 to 0.357 (no state change)."
+ }
+]

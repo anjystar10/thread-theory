@@ -1,0 +1,633 @@
+[
+ {
+  "system": "apple",
+  "D": 0.4,
+  "D_evidence": "Two segments at material scale (Q4 FY26 hardware: iPhone $57.6B, Mac $10.8B, iPad $6.2B, WHA $8.3B; Services $31.6B incl. App Store, ads, Google search-default licensing), but Services monetize the same installed base (CFO: installed base at all-time high across all categories), so one integrated ecosystem logic with a services variant. AI is sourced via a partner (Gemini) rather than a separate business logic; capex only $9B. Less divergent than the median large consumer-tech peer (cloud/ads/marketplace conglomerates). Anchor between 0.30 and 0.50.",
+  "over_divergence": false,
+  "Delta": 0.5,
+  "Delta_evidence": "Live Threads: five product/service lines all active with iPhone +17% and Mac +24%; personalized Siri on Apple Foundation Models built on Google Gemini (Jan 2026), still in ramp ('costs related to the ramp of Siri AI'); India manufacturing shift (~55M iPhones in 2025, Foxconn/Tata/Pegatron); $600B four-year US manufacturing programme; R&D $45.8B (+32%); new CEO Ternus from 1 Sep 2026; announced 2027 pipeline (iPhone 18/18e, iPad 12, 'MacBook Neo', possible OLED MacBook Pro - speculative). Offsets: AI capability depends on a third party and capex ($9B) is a fraction of peers' AI spend; iPad and WHA declining. Net: about the median peer. Anchor 0.50.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Net sales $114,477M, +12% y/y, Sep-quarter record",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Periodic result; +12% <20%; record continues steady growth; Apple's own guided range not found in a primary source (only 9to5Mac's implied 9-11%), so test 2 not applied"
+   },
+   {
+    "n": 2,
+    "bullet": "Gross margin $54,820M, 47.9% incl ~1pt tariff refunds vs $48,341M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Dollar change +13%; prior-year % not given so no pp comparison"
+   },
+   {
+    "n": 3,
+    "bullet": "Operating income $35,631M vs $32,427M; net income $30,711M vs $27,466M",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+9.9% y/y"
+   },
+   {
+    "n": 4,
+    "bullet": "Diluted EPS $2.10 vs $1.85 (+14%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+14% <20%"
+   },
+   {
+    "n": 5,
+    "bullet": "iPhone $57,583M vs $49,025M (+17%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "+17% <20%"
+   },
+   {
+    "n": 6,
+    "bullet": "Mac $10,792M vs $8,726M (+24%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+24% y/y >=20% on a material base (~9% of revenue)"
+   },
+   {
+    "n": 7,
+    "bullet": "iPad $6,229M vs $6,952M (-10%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-10%; prior-period iPad direction not given, so no evidenced reversal"
+   },
+   {
+    "n": 8,
+    "bullet": "Wearables/Home/Accessories $8,300M vs $9,013M (-8%)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "-8%; no evidenced reversal"
+   },
+   {
+    "n": 9,
+    "bullet": "Services $31,573M vs $28,750M (+10%), all-time high",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Record continuing steady growth; +10%"
+   },
+   {
+    "n": 10,
+    "bullet": "Greater China $17,539M vs $14,493M (+21%); other regions",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "First fact Greater China +21% y/y >=20%, material base"
+   },
+   {
+    "n": 11,
+    "bullet": "Inventory +154.3% y/y to $14.54B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "+154% y/y; base ~3% of revenue, material"
+   },
+   {
+    "n": 12,
+    "bullet": "12-month operating cash flow $145.1B vs $111.5B; buybacks; dividends",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "Twelve-month figure but adds a fact (cash flow) absent from quarterly bullets, so not skipped under (d); +30% y/y"
+   },
+   {
+    "n": 13,
+    "bullet": "Cash $36.3B; marketable securities; equity $112.1B vs $73.7B",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact (cash $36.3B) has no comparison"
+   },
+   {
+    "n": 14,
+    "bullet": "Dec-quarter guidance: revenue +7-10%, GM 45-46%, etc.",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Routine guidance for a new quarter; first fact (revenue growth guide) is not a raise/cut of an existing guide"
+   },
+   {
+    "n": 15,
+    "bullet": "CFO: memory and Siri ramp costs to pressure margins; CEO: memory pricing 'unprecedented'",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Qualitative commentary; no new event or comparison"
+   },
+   {
+    "n": 16,
+    "bullet": "Supply constrained for iPhone, Mac, iPad; Mac/iPad demand stronger than expected",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No new event, threshold or quantified change"
+   },
+   {
+    "n": 17,
+    "bullet": "FY2026 free cash flow $136.1B, +38%",
+    "counted": false,
+    "skip_reason": "(d)/(c): annual total including current quarter; overlaps the twelve-month cash-flow fact already counted",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 18,
+    "bullet": "Trend: Dec 2025 quarter revenue $143.8B",
+    "counted": false,
+    "skip_reason": "(a) not about current quarter",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 19,
+    "bullet": "Trend: Mar 2026 quarter revenue $111.2B",
+    "counted": false,
+    "skip_reason": "(a) not about current quarter",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 20,
+    "bullet": "Trend: Jun 2026 quarter revenue $109.4B, GM 50.1%",
+    "counted": false,
+    "skip_reason": "(a) not about current quarter",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 21,
+    "bullet": "Trend: Sep 2026 quarter +12%, EPS +14%; growth 16/17/16/12",
+    "counted": false,
+    "skip_reason": "(c) restates counted facts",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   }
+  ],
+  "seals": {
+   "s1": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "unknown": false,
+    "contested": false,
+    "evidence": "Deficit 0.50: unresolved conflict between 'keep AI capex light' ($9B capex vs $12.7B) and the goal of shipping a capable personalized Siri, now dependent on Google, which also pays Apple for search defaults; Siri ramp costs now pressure margins. Also India-shift vs scale (still ~9M US-bound iPhones from China). No stated priority rule. Judged non-core: the main model (hardware + installed-base Services) is not itself in conflict; 0.25 not evidenced."
+   },
+   "s2": {
+    "low": 0.5,
+    "high": 0.75,
+    "score": 0.625,
+    "unknown": true,
+    "contested": false,
+    "evidence": "Silent: no evidence on pay or unit incentives; succession was unanimous and planned (Ternus CEO 1 Sep 2026, Cook exec chairman), no deficit evidenced; Google is a competitor-supplier but no visible conflict is reported. Neither positive level is evidenced."
+   },
+   "s3": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "unknown": false,
+    "contested": false,
+    "evidence": "Dependencies measured: guidance explicitly assumes constrained supply and current tariffs; tariff-refund effects quantified (~2pts Jun, ~1pt Sep margin; $0.05 EPS); memory-cost pressure named; inventory up 154% partly stockpiling (hedge). One notable blind spot: AI/Siri readiness (announced June 2024, delayed Mar 2025, reworked on Gemini Jan 2026, slipped again Feb 2026). The Siri issue was acted on (Gemini rework), so 0.25 'not corrected' not evidenced."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "unknown": false,
+    "contested": false,
+    "evidence": "Deficit 0.50: corrections happen but late or under external force: Siri delays since 2025 still not confirmed shipped by Dec 2026 (>4 quarters); EU App Store terms changed only after the EUR 500M fine (regulator). Some timely corrections (India output 36M->55M; tariff refunds pursued after Feb 2026 ruling; succession executed on schedule), so 0.25 'repeated failure' judged not evidenced."
+   },
+   "s5": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "unknown": false,
+    "contested": false,
+    "evidence": "No deficit: segment structure unchanged; expansion deliberate and explained: $600B four-year US manufacturing commitment, Gemini partnership announced explicitly, India supply shift with stated goal. Not 1.00 because AI scope (in-house vs partner) shifted and its status is unclear."
+   }
+  },
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "Light AI capex vs capable-Siri commitment",
+     "evidence": "Capex $9B (from $12.7B) while Siri relies on Google models and has slipped repeatedly; Siri ramp costs now cited as margin pressure"
+    },
+    {
+     "between": "Margin/pricing vs volume growth",
+     "evidence": "US iPhone +$100 price rise Sep 2026, GM guide 45-46% vs 47.9%, while supply constrained and memory costs 'unprecedented'"
+    },
+    {
+     "between": "Services growth vs App Store/Google-payment defence",
+     "evidence": "Services rely on App Store fees and Google default payments under DOJ, EU DMA (challenge dismissed 8 Jul 2026), UK CMA, Italy proceedings"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Supply most US iPhones from India by end-2026",
+     "hidden_prerequisite": "Continued Indian production-linked incentives",
+     "evidence": "PLI reported to expire 31 Mar 2026, replacement unconfirmed; ~9M US-bound iPhones still from China"
+    },
+    {
+     "commitment": "Personalized Siri on Apple Foundation Models",
+     "hidden_prerequisite": "Continued Google cooperation as model supplier",
+     "evidence": "Google 'provides the most capable foundation' (Jan 2026); Google search case appeals could alter the wider relationship"
+    },
+    {
+     "commitment": "Margin outlook",
+     "hidden_prerequisite": "Tariffs unchanged and memory costs bounded",
+     "evidence": "Guidance assumes tariffs 'remain in effect'; Section 122 tariffs limited to 150 days; DRAM +10-15% q/q"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "Major shifts touching the core in the last 4 quarters: IEEPA tariffs struck down 20 Feb 2026 and replaced by 15% Section 122 tariffs; DRAM prices up 10-15% q/q with CEO calling memory pricing 'unprecedented'; China smartphone market at a 14-year low; EU DMA challenge dismissed, UK CMA remedies, Italy probe; hot CPI and possible Fed hike."
+  },
+  "alpha_hat": {
+   "value": 1.25,
+   "evidence": "Buffers clearly exceed current pressures: ~$136.9B cash and securities, FCF $136.1B, OCF $145.1B, $28B returned in one quarter; pressures are absorbed through margin guidance (45-46%) and pricing, not by cutting commitments. Siri delays are capability-driven, not capacity-driven."
+  },
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Lo",
+   "Delta": "Hi",
+   "Omega": "Lo"
+  },
+  "edge_axes": [
+   "Delta",
+   "gate"
+  ],
+  "state": "Entropic Dissolution",
+  "state_set": [
+   "Entropic Dissolution",
+   "Baseline Decay",
+   "Optimized Stagnation",
+   "Stable Equilibrium"
+  ],
+  "confidence": 0.45,
+  "hardest_judgment": "Seal 2: the dossier is silent on incentives, forcing unknown (0.50-0.75), which puts the gate on the Edge by rule even though Seal 1 at 0.50 means the gate could not actually pass; I applied the Edge rule mechanically, which adds the High-Omega states to the set. Second: Seal 1 at 0.50 vs 0.25 depends on whether the AI-capex/Siri conflict counts as core; I judged it non-core. Also net sales (+12%) may beat an implied 9-11% guide (test 2), but Apple's own range was not in a primary source, so I classed it routine.",
+  "n_claims": 16,
+  "phi": 0.25,
+  "omega_q": 0.625,
+  "mvs_pass": false,
+  "omega_eff": 0.49,
+  "gamma": 0.4,
+  "theta": 0.613,
+  "tempo": 0.408
+ },
+ {
+  "system": "turkey",
+  "D": 0.55,
+  "D_evidence": "Three instrument families at material scale with partly opposing logics: tight monetary policy (36% rate, 39% effective funding, repo auctions suspended), FX management defending a ~1.8%/month depreciation pace with reserves (gross $210bn->$140.2bn) despite a declared floating regime, and simultaneous emergency liquidity (repo auctions to 300bn lira, bank borrowing limits raised tenfold) plus loan-growth caps raised 0.5pt; fiscal consolidation (3.1% deficit) and income policy (minimum wage, administered prices). EM stabilization peers typically combine the same three families; Turkey's tight-plus-liquidity-plus-FX-defence mix is slightly more heterogeneous than the median. Anchor 0.50, nudged to 0.55.",
+  "over_divergence": false,
+  "Delta": 0.6,
+  "Delta_evidence": "Many live, distinct Threads: policy rate and corridor (36/39/34.5); repo-auction suspension (Mar-Aug and from 26-27 Nov 2026); required-reserve remuneration raised 86%->90%; loan-growth caps; weekly reserve and FX operations; MTP 2027-29 with interim path 21/13.5/9; fiscal measures (anti-informality drive, tax expenditures cut, fuel sliding-scale ended, tax revenue 17.9% of GDP target); minimum-wage decision due 31 Dec; food-supply early-warning approach; fund-liquidation response with SPK; Market Participants Survey and trend indicators acted on. Clearly richer than a median EM programme's toolset. Anchor between 0.50 and 0.70.",
+  "claims": [
+   {
+    "n": 1,
+    "bullet": "Nov CPI 30.08% y/y vs 29.8% Oct; rose 0.3pt",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Direction reversed (Aug 31.51% -> Oct 29.8% falling, Nov rising) and back above the 30% threshold after the first sub-30% print. CPI treated as the programme's own target metric, inside the boundary"
+   },
+   {
+    "n": 2,
+    "bullet": "Jan-Nov cumulative 28.94%; 12-month average 31.13%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "No comparison"
+   },
+   {
+    "n": 3,
+    "bullet": "Nov components: services 36.21%, goods, energy, food",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact (services 36.21%) has no comparison"
+   },
+   {
+    "n": 4,
+    "bullet": "Core B 28.17%, core C 27.92%; both fell",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Falling continues the trend; no reversal or >=3pp change evidenced"
+   },
+   {
+    "n": 5,
+    "bullet": "SA underlying trend ~1.7% m/m vs 2.6% in April",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "0.9pp change <3pp; continues improving direction"
+   },
+   {
+    "n": 6,
+    "bullet": "10 Dec policy rate held at 36% (expected)",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Expected hold; not a reversal"
+   },
+   {
+    "n": 7,
+    "bullet": "26-27 Nov one-week repo auctions suspended; RR remuneration 86%->90%",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "1",
+    "reason": "Operating-regime change: funding moved to 39% overnight rate (de facto tightening)"
+   },
+   {
+    "n": 8,
+    "bullet": "Q3 GDP +3.0% y/y vs 2.7% forecast",
+    "counted": false,
+    "skip_reason": "(b) macro data outside the declared boundary",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 9,
+    "bullet": "Oct unemployment 8.3%",
+    "counted": false,
+    "skip_reason": "(b) macro data",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 10,
+    "bullet": "Gross reserves $140.2bn, down $21.9bn since 22 Oct; $210bn in Feb",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "3",
+    "reason": "CBRT balance sheet (inside). ~-23% vs end-2025 ($42bn below per IMF) and -33% vs Feb: >=20%"
+   },
+   {
+    "n": 11,
+    "bullet": "Net reserves ex-swaps -$112m, first negative since May 2024",
+    "counted": true,
+    "skip_reason": "",
+    "class": "novel",
+    "test": "2",
+    "reason": "Threshold crossing (turned negative)"
+   },
+   {
+    "n": 12,
+    "bullet": "Early Dec net inflows ~$5bn; depreciation ~1.8%/month",
+    "counted": false,
+    "skip_reason": "(b) first fact is market capital flows",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 13,
+    "bullet": "9 Dec CDS 284bp; portfolio outflows $3.5bn",
+    "counted": false,
+    "skip_reason": "(b) market data",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 14,
+    "bullet": "27 Nov week foreign outflows $1.6bn; carry trade; FX deposits",
+    "counted": false,
+    "skip_reason": "(b) market data",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 15,
+    "bullet": "Oct current account surplus $1.04bn",
+    "counted": false,
+    "skip_reason": "(b) macro data",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 16,
+    "bullet": "Nov budget surplus 143.7bn lira; Jan-Nov deficit 2.18tn",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "First fact (Nov surplus) has no comparison to a prior balance; nominal growth rates are not real-adjusted below 20pp gap"
+   },
+   {
+    "n": 17,
+    "bullet": "2026 deficit projected 3.1% of GDP, primary surplus 193bn",
+    "counted": true,
+    "skip_reason": "",
+    "class": "routine",
+    "test": "4",
+    "reason": "Reaffirmed projection (routine guidance); no revision within this bullet"
+   },
+   {
+    "n": 18,
+    "bullet": "Market Participants Survey: year-end CPI 29.93%, 12m 24.11%",
+    "counted": false,
+    "skip_reason": "(b) market expectations",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 19,
+    "bullet": "Household/real-sector expectations 43.2%/31.7%",
+    "counted": false,
+    "skip_reason": "(b) outside boundary",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 20,
+    "bullet": "Trend policy rate: Jan 2026 last cut ... 22 Oct cut to 36%",
+    "counted": false,
+    "skip_reason": "(a) first stated fact (Jan 2026) not in current window",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 21,
+    "bullet": "Trend CPI: Mar 30.9% ... Nov 30.08%",
+    "counted": false,
+    "skip_reason": "(a)/(c) first fact outside window; rest restates",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   },
+   {
+    "n": 22,
+    "bullet": "Trend GDP",
+    "counted": false,
+    "skip_reason": "(b) macro data",
+    "class": "routine",
+    "test": "4",
+    "reason": "skipped"
+   }
+  ],
+  "seals": {
+   "s1": {
+    "low": 0.25,
+    "high": 0.25,
+    "score": 0.25,
+    "unknown": false,
+    "contested": false,
+    "evidence": "Deficit 0.25: unresolved conflict touching the policy anchor. The declared floating regime and inflation target coexist with defending a ~1.8%/month depreciation pace that drained reserves (gross $210bn->$140.2bn; net ex-swaps negative); a 22 Oct rate cut was followed within five weeks by de facto tightening (repo suspended, funding at 39%); tight stance coexists with emergency liquidity and loosened loan caps. Şimşek gives a partial priority statement (lower inflation and two-way flows before full floating), but it does not resolve the cut/tighten inconsistency. 0.00 not evidenced: the anchor is not being abandoned."
+   },
+   "s2": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "unknown": false,
+    "contested": false,
+    "evidence": "Deficit 0.50: unresolved labour/income-policy misalignment: minimum-wage increase expected 25-30% vs 2027 target 21%; Türk-İş boycotting the commission and demanding net 46,000 lira; IMF notes indexation raises disinflation cost 1.5x. No evidence of top-leadership misalignment actively harming execution (Şimşek and Karahan aligned; Şimşek rejected claims targets were raised to loosen policy)."
+   },
+   "s3": {
+    "low": 0.75,
+    "high": 0.75,
+    "score": 0.75,
+    "unknown": false,
+    "contested": false,
+    "evidence": "No deficit evidenced at 0.25/0.50: dependencies are measured and published (shock attribution ~7pp from the Iran war; oil, import and food assumptions raised in the Nov report; weekly reserve data; trend indicators). Prior wrong forecasts (2026 target 16%) were corrected by published revisions. One notable blind spot: capital-flow/financial-sector vulnerability (Sept fund liquidations of $19bn with stock manipulation; $40bn+ reserve sales Sep-Nov leading to negative net reserves)."
+   },
+   "s4": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "unknown": false,
+    "contested": false,
+    "evidence": "Deficit 0.50: corrections are fast but mostly forced by markets: repo suspensions (1 Mar, 26-27 Nov) responded to war shock and outflows; Fitch outlook cut 10 Apr after reserve losses; the core deviation (inflation above path) was handled by revising targets (2026 16%->24%; 2027 9%->15%->21%) rather than correcting it, and earlier targets were still missed. Not 0.25: revisions were published and policy did respond."
+   },
+   "s5": {
+    "low": 0.5,
+    "high": 0.5,
+    "score": 0.5,
+    "unknown": false,
+    "contested": false,
+    "evidence": "Deficit 0.50: blurred boundary between monetary policy, financial-stability rescue and quasi-fiscal support: CBRT liquidity backstop for fund liquidations (bank borrowing limits raised tenfold), BBVA expects quasi-fiscal support 'earlier and larger'. Operating framework switched twice (repo suspended Mar-Aug and again Nov) but the programme's scope (monetary+fiscal+income) is stable, so 0.25 not evidenced."
+   }
+  },
+  "evidence_audit": {
+   "leaks": [
+    {
+     "between": "Floating exchange rate commitment vs managed depreciation defended with reserves",
+     "evidence": "~1.8%/month depreciation pace; gross reserves $210bn->$140.2bn; net ex-swaps -$112m"
+    },
+    {
+     "between": "Tight monetary stance vs financial-stability liquidity and credit easing",
+     "evidence": "Repo auctions to 300bn lira, borrowing limits x10 (Sept); loan caps +0.5pt (11 Nov) alongside 39% funding"
+    },
+    {
+     "between": "Disinflation target vs income policy",
+     "evidence": "Minimum wage expected +25-30% vs 21% 2027 target"
+    },
+    {
+     "between": "Fiscal discipline vs interest burden/deficit path",
+     "evidence": "Interest +38.6% y/y; 2027 deficit target 3.5% above 2026 outcome 3.1%"
+    }
+   ],
+   "unsealed_vectors": [
+    {
+     "commitment": "Interim path 21% end-2027",
+     "hidden_prerequisite": "Oil and geopolitics stabilise; coordination holds",
+     "evidence": "CBRT forecasts 'assume coordination holds'; Brent $112 on 22 Oct; oil assumptions raised in Nov"
+    },
+    {
+     "commitment": "Convergence by end-2027 (Şimşek 3.4-year belief)",
+     "hidden_prerequisite": "Expectations re-anchor",
+     "evidence": "Household 12m expectations 43.2% vs market 24.11%"
+    },
+    {
+     "commitment": "Floating regime retained",
+     "hidden_prerequisite": "Adequate reserves to manage FX path",
+     "evidence": "Net reserves ex-swaps turned negative 27 Nov"
+    }
+   ]
+  },
+  "phi_env": {
+   "category": "turbulent",
+   "value": 0.5,
+   "evidence": "Major shifts hitting the core over the last 4 quarters: US-Israeli war with Iran (Feb/Mar 2026) with $50bn+ intervention; Brent $112 on 22 Oct; Sept fund liquidations; gold price falls and carry unwind ($65.3bn->$46bn); IMF says shocks hurt growth, inflation and buffers. Not classed crisis because ratings held (Moody's Ba3 stable, Fitch BB- stable, S&P stable) and the banking system remained resilient per IMF."
+  },
+  "alpha_hat": {
+   "value": 0.75,
+   "evidence": "Pressures are already forcing commitments to be deferred for lack of capacity: interim targets pushed out (2026 16%->24%, 2027 9%->15%->21%, single digits to 2029); reserves drained to negative net ex-swaps; repo auctions suspended twice; Fitch outlook cut on reserves."
+  },
+  "rupture_flag": false,
+  "high_low": {
+   "D": "Hi",
+   "Delta": "Hi",
+   "Omega": "Lo"
+  },
+  "edge_axes": [
+   "D",
+   "tempo"
+  ],
+  "state": "Novel Outcome",
+  "state_set": [
+   "Novel Outcome",
+   "Entropic Dissolution"
+  ],
+  "confidence": 0.5,
+  "hardest_judgment": "The claim-pool boundary: rule (b) excludes 'macro data', but this Node is a macro programme. I counted CPI and core inflation (the programme's own target metric), CBRT reserves and budget data (the Node's balance sheets) and excluded GDP, unemployment, current account, capital flows, CDS and survey expectations. Excluding CPI too would leave fewer than 8 claims (Phi insufficient). This also leaves tempo on the Edge (omega 0.99, rupture flag just unset). Phi_env turbulent vs crisis was the second close call; crisis (0.70) would raise Gamma further but not change the state.",
+  "n_claims": 11,
+  "phi": 0.364,
+  "omega_q": 0.5,
+  "mvs_pass": false,
+  "omega_eff": 0.49,
+  "gamma": 0.667,
+  "theta": 0.367,
+  "tempo": 0.989
+ }
+]

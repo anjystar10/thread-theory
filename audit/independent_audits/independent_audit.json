@@ -1,0 +1,452 @@
+[
+ {
+  "title": "Δ_sys operationalises v3 Flux, not v3 Density",
+  "target": "instrument",
+  "quote": "Δ_sys = N_novel ÷ N_claims (three decimals).",
+  "category": "validity",
+  "severity": "critical",
+  "explanation": "v3 defines Density as a stock: \"Density (Δ) measures how many active Threads are currently present and interacting in the Node. It is a snapshot\", and separately \"Flux (Φ) measures how fast the Thread composition is changing\" with \"Φ = N_new_active / (N_total_active × τ_Thread)\". Δ_sys (share of NEW/NOVEL claims in the latest τ) is that Flux ratio, and is the same formula A-002 gives for Φ (\"Φ = N_new ÷ N_active per cycle\"). Consequence: v3's \"High Δ + Low Φ: Many active Threads, stable composition ... Library example\" scores LOW Δ under the instrument, so the D/Δ/Ω grid is being driven by a flux measure on its Δ axis. This also makes SA-02's 'overlap' a definitional identity, not a partial overlap.",
+  "suggested_fix": "Either (a) relabel the axis honestly (it is a novelty/flux share) and amend v3's state semantics accordingly, or (b) build a Density measure that counts/weights active, interacting decision-relevant threads regardless of novelty, and move the NOVEL share to Φ. Record the choice as an amendment that explicitly supersedes v3 L1892 and A-002's Φ formula.",
+  "confidence": "high"
+ },
+ {
+  "title": "SA-02 fix misdiagnoses the overlap and silently redefines Φ/tempo away from v3 and A-001/A-002",
+  "target": "self-audit SA-02",
+  "quote": "Fix (A-022): Φ_cur is restricted to pressure from OUTSIDE the declared boundary (competitors, regulation, macro, technology, geopolitics)",
+  "category": "validity",
+  "severity": "major",
+  "explanation": "The real overlap is that Δ_sys already IS the v3/A-002 flux (see previous finding). Moving Φ_cur outside the boundary does not remove that; it changes what tempo means. v3's ω is about the Node's own thread arrival rate: \"how fast new Threads are arriving relative to the system's natural rhythm\"; A-001 says \"Density and Flux are scored on these\" (Threads); A-002 says \"rupture when Φ > θ\" with Φ = N_new ÷ N_active. After A-022, rupture means 'environment pressure exceeds integrity×capacity', a different construct, and A-001/A-002/A-004 were not amended (A-022 is not even in the ledger).",
+  "suggested_fix": "State explicitly in a ledger amendment that Φ_cur is an external-load construct replacing v3 flux in the rupture law, amend A-001/A-002/A-004 text to match, and justify why external load (not internal flux) is what v3's rupture/tempo should read.",
+  "confidence": "high"
+ },
+ {
+  "title": "Double counting survives the SA-02 fix: section 3 carries environment facts that also feed Φ_cur",
+  "target": "instrument",
+  "quote": "Do not count the Node's own announcements, results or reorganisations here; those belong to Δ_sys.",
+  "category": "logic",
+  "severity": "major",
+  "explanation": "The exclusion runs only one way. Δ_sys takes every section-3 bullet, and section 3 routinely contains external facts. Apple dossier §3: \"12 Oct 2026: Counterpoint: global smartphone shipments -20% YoY in Q3 2026\" (a market/environment fact, NOVEL by the ≥20% rule) also appears in §8 (\"Counterpoint -20% in Q3\") and drives Φ_cur. So a turbulent environment still raises both Δ_sys and Φ_cur. SA-02 promised \"Residual overlap is logged, not hidden\" but neither the instrument nor the rater output schema has any field to log it.",
+  "suggested_fix": "In §2 add: skip bullets whose subject is outside the declared boundary (competitors, market totals, regulators, macro). Add an 'overlap_log' field to the rater schema, or delete the 'logged' claim.",
+  "confidence": "high"
+ },
+ {
+  "title": "Tempo bands contradict v3: v3's Controlled Outcome (ω > 1) is relabelled a rupture flag",
+  "target": "amendment A-004",
+  "quote": "Tempo ω = Φ ÷ θ: Laminar < 0.5, Controlled 0.5–1.0, rupture flag > 1.",
+  "category": "validity",
+  "severity": "major",
+  "explanation": "v3: \"ω > 1.0 ... Under high Ω_Q this produces sudden high-impact Controlled Outcome ... Under low Ω_Q this produces Rupture\" and \"ω < 1.0 ... This produces Laminar Emergence\". In v3 the Hi/Hi/Hi cell never ruptures; rupture belongs to Low Ω. A-004 / instrument §5 put the whole Controlled band (0.5–1.0) inside v3's Laminar region and turn v3's Controlled region into \"Controlled Outcome — rupture flag\". SA-03 says the v2 tempo \"keeps the ordering (Laminar < Controlled < rupture)\" — false: v3 has no rupture tier above Controlled under High Ω. A-004 does not state that it overrides v3 here. (ω is also a different quantity: v3 ω = Φ/τ_Thread, instrument ω = Φ_cur/θ.)",
+  "suggested_fix": "Amend A-004 to say openly it replaces v3's ω and its 1.0 threshold, or map back to v3: Laminar ω < 1, Controlled ω ≥ 1 under High Ω, rupture only in Low-Ω cells. Correct SA-03's description.",
+  "confidence": "high"
+ },
+ {
+  "title": "Laminar vs Controlled vs rupture is almost entirely a function of the Φ_cur category",
+  "target": "instrument",
+  "quote": "θ = Ω_Q × α̂ (rupture threshold). Tempo ω = Φ_cur ÷ θ.",
+  "category": "math",
+  "severity": "major",
+  "explanation": "Enumerating every High-Ω configuration (Φ_env × α̂ × Ω_Q in 0.025 steps, cut max(0.5,Γ)): Φ_cur = stable → 216/216 Laminar; normal → 175 Laminar / 41 Controlled; turbulent → 32 Laminar / 170 Controlled / 14 rupture; crisis → 0 Laminar / 136 Controlled / 80 rupture. Algebraically: High Ω implies θ ≥ max(0.5·α̂, Φ_env), so a rupture flag in Hi/Hi/Hi requires Φ_cur strictly above Φ_env (one category jump) and Laminar is impossible under crisis. The 'temporal variant' therefore reports the analyst's environment category, not the Node's rhythm.",
+  "suggested_fix": "Either drop tempo from state labels until Φ is a measured quantity, or report it as 'environment calm/stressed' rather than as a property of the Node's emergence mode.",
+  "confidence": "high"
+ },
+ {
+  "title": "'Highest MET level' on deficit-describing levels ignores the worst evidence (systematic upward bias)",
+  "target": "instrument",
+  "quote": "A seal's score is the highest MET level.",
+  "category": "bias",
+  "severity": "critical",
+  "explanation": "The lower levels describe deficits, and a worse deficit usually also satisfies a milder one. Seal 2: a misalignment \"at the top leadership level that is actively harming execution\" (0.25) is also \"One material misalignment documented ... without resolution\" (0.50), so 0.50 is MET and wins; 0.25 can only win if a rater reads 'one' as 'exactly one'. Seal 1: a \"public reversal of a core commitment\" (0.25) co-exists with \"At least one unresolved conflict ... confined to one business/policy area\" (0.50). Taking the HIGHEST met description selects the most favourable deficit that fits any part of the evidence. The levels are not a cumulative ladder, so 'highest MET' is the wrong aggregation. SA-07/A-023 refined MET/FAILED but did not catch this.",
+  "suggested_fix": "Score deficits from the bottom: seal score = the LOWEST level whose deficit description is evidenced (worst evidenced deficit caps the seal); upper levels are reachable only if no lower deficit is evidenced. Or rewrite each level with explicit exclusion clauses ('and none of the 0.25 conditions').",
+  "confidence": "high"
+ },
+ {
+  "title": "Shared criteria make the 'uncertainty midpoint' fire on silence, adding +0.125 by default",
+  "target": "instrument",
+  "quote": "if the next level up is neither MET nor FAILED (some of its criteria are evidenced and the rest are simply not addressed by the evidence), record `low` = the MET level and `high` = the next level; the score is their midpoint",
+  "category": "gaming",
+  "severity": "major",
+  "explanation": "Adjacent levels share criteria. Seal 1 0.50 is MET by an unresolved conflict; 0.75 begins \"Conflicts exist\" (thus automatically 'evidenced') plus \"explicitly acknowledged ... with a stated priority rule\". If the dossier simply does not mention a priority rule, 0.75 is 'neither MET nor FAILED' and the seal becomes 0.625. So absence of evidence raises scores. A dossier writer (or a dossier brief that does not ask for priority rules / incentive documents) raises Ω_Q by omission, and thinly documented systems drift up. 'Never resolve doubt automatically downward or upward' is violated in practice: the rule only ever looks one level UP.",
+  "suggested_fix": "Count a higher-level criterion as 'evidenced' only if it is unique to that level (not shared with the MET level). If all unique criteria are unaddressed, score the MET level and flag 'unknown' in hardest_judgment.",
+  "confidence": "high"
+ },
+ {
+  "title": "No rule when no level is MET (e.g. Seal 4 for a system with no documented deviations)",
+  "target": "instrument",
+  "quote": "1.00 Documented record of timely self-correction: ≥ 2 deviations in the last 8 τ corrected within 4 τ, with functioning metrics.",
+  "category": "logic",
+  "severity": "major",
+  "explanation": "Seal 4 every level presupposes deviations: 0.75 \"At least one documented timely correction\", 0.50 \"Corrections happen, but late\", 0.25 \"Repeated failure to correct\", 0.00 \"deviations denied\". A system with no deviations (or none in the dossier) meets none, and 'highest MET level' is undefined. Same for Seal 2 1.00 (\"Documented incentives (pay, ownership, mandates, coalition terms)\"), which governments and private entities rarely document. Raters will improvise, differently. It also caps a well-run, deviation-free system below 0.75 on Seal 4: the instrument rewards having had problems.",
+  "suggested_fix": "Add a default: if no level is MET, score the level whose criteria are best supported and set low/high to the adjacent levels, recorded in hardest_judgment; for Seal 4 add 'no material deviations in 8 τ and monitoring in place' at 0.75 or 1.00.",
+  "confidence": "high"
+ },
+ {
+  "title": "Seal 1 punishes public self-correction that Seal 4 rewards, and can trip the MVS gate for it",
+  "target": "instrument",
+  "quote": "0.25 Several unresolved conflicts, or one that touches the core business model / policy anchor, or a public reversal of a core commitment in the last 4 τ.",
+  "category": "bias",
+  "severity": "major",
+  "explanation": "A Node that publicly abandons a failing commitment lands at Seal 1 ≤ 0.25 → mvs_pass false → Integrity Lo, while the same event counts as a timely correction under Seal 4. Apple dossier: dropped its \"net cash neutral\" target (30 Apr 2026) and pivoted Siri to Gemini (12 Jan 2026) with Cook saying Apple Intelligence had \"not yet delivered on everything we promised\" — both inside 4 τ. A Node that quietly persists with an incoherent commitment scores higher. v3 Seal 1 is about axioms that cannot \"all be true simultaneously\", i.e. conflict present now, not past reversals. The rule biases toward stubborn systems and against transparent ones.",
+  "suggested_fix": "Remove 'public reversal' from Seal 1; score Seal 1 on conflicts present at the scoring date. Score reversals under Seal 4 (correction) or Seal 5 (scope change).",
+  "confidence": "high"
+ },
+ {
+  "title": "SA-01's gate threshold (≥ 0.50) does not implement v3's 'fully present' Minimum Viable Seal",
+  "target": "self-audit SA-01",
+  "quote": "Fix (A-021): keep the mean as the score, but High Ω additionally requires Seal 1 ≥ 0.50 and Seal 2 ≥ 0.50",
+  "category": "validity",
+  "severity": "major",
+  "explanation": "v3: \"the configuration requiring Seals 1 and 2 to be fully present at all stages\". Under the instrument, Seal 1 = 0.50 means \"At least one unresolved conflict between core commitments is visible\" and Seal 2 = 0.50 means \"One material misalignment documented ... without resolution\" — not 'fully present'. The gate therefore passes systems v3 says cannot stay above 0.5. SA-11 itself passes the project \"only just\" at exactly 0.50/0.50. The instrument also cites v3 as authority (\"Seals 1 and 2 are load-bearing (v3, Minimum Viable Seal)\") while using a weaker rule.",
+  "suggested_fix": "Gate at ≥ 0.75 (conflicts acknowledged with a priority rule; minor misalignment being corrected), or keep 0.50 but record an amendment that explicitly weakens v3's MVS and say why.",
+  "confidence": "high"
+ },
+ {
+  "title": "MVS gate is a hard flip that the Edge rule excludes, even when the seal itself is recorded as uncertain",
+  "target": "instrument",
+  "quote": "a failed MVS gate is never on the Edge",
+  "category": "logic",
+  "severity": "major",
+  "explanation": "A Seal 1 recorded as low 0.25 / high 0.50 scores 0.375 and fails the gate, although the scorer has stated it may be 0.50 (pass). Conversely Seal 1 = 0.50 exactly passes with no Edge flag, though one level down flips Ω to Lo. So the single most decisive switch for Ω (it overrides Ω_Q entirely) is the only one whose uncertainty never reaches state_set, and the 'between X and Y' safeguard is bypassed. Also asymmetric: a passing gate at 0.50 is never flagged either.",
+  "suggested_fix": "Put Ω on the Edge whenever Seal 1 or Seal 2 has low < 0.50 ≤ high, or equals 0.50, or the three scorers disagree on mvs_pass.",
+  "confidence": "high"
+ },
+ {
+  "title": "θ and tempo use the ungated Ω_Q, so a gate-failed system can still be computed as well-sealed",
+  "target": "instrument",
+  "quote": "If Seal 1 < 0.50 or Seal 2 < 0.50, integrity is **Lo** in the state grid regardless of Ω_Q",
+  "category": "logic",
+  "severity": "minor",
+  "explanation": "v3 says such a system \"cannot maintain Ω_Q > 0.5\". The instrument keeps Ω_Q (e.g. 0.80 with Seal 1 = 0) for θ = Ω_Q × α̂ and ω, so the rupture threshold of a gate-failed system is computed as if it were well sealed. Ω is Lo for the grid but high for the rupture law in the same analysis.",
+  "suggested_fix": "When mvs_pass is false, cap Ω_Q at 0.49 (or at min(Seal1, Seal2)) for θ, or state explicitly that θ ignores the gate and why.",
+  "confidence": "medium"
+ },
+ {
+  "title": "SA-11 self-score passes the gate only by choosing the lenient level",
+  "target": "self-audit SA-11",
+  "quote": "Seal 1 Axiom Consistency 0.50: two core commitments conflict: \"keep it private / test only with AI\" vs \"independent, adversarial validation\" (Success Condition A is blocked by it).",
+  "category": "validity",
+  "severity": "minor",
+  "explanation": "By its own description the conflict blocks a success condition of the theory, i.e. it \"touches the core business model / policy anchor\" (Seal 1 0.25), not one \"confined to one business/policy area\" (0.50). Seal 2's stated cause (the author wants it to work; all judges from one agreeable family) is a misalignment \"at the top leadership level\" (0.25). Under a strict reading both seals are 0.25, mvs_pass is false and the project is Lo-Ω, not 'passes only just'. This shows the gate outcome is a single judgement call (see the 'highest MET level' finding) and that the self-scorer resolved it in the favourable direction.",
+  "suggested_fix": "Rescore SA-11 with explicit FAILED/MET checks for 0.50's 'confined to one area' and 0.25's 'top leadership level' criteria, and report the gate as Edge.",
+  "confidence": "medium"
+ },
+ {
+  "title": "Seal 1 and Seal 2 'one' vs 'several' rebuild the granularity problem of TT-018",
+  "target": "instrument",
+  "quote": "0.50 At least one unresolved conflict ... confined to one business/policy area. / 0.25 Several unresolved conflicts",
+  "category": "logic",
+  "severity": "minor",
+  "explanation": "Whether Apple's margin/price, privacy/Google-cloud, capex/AI-compute and free-AI/inference-cost tensions (dossier §6) are 'one' conflict or 'several' is a splitting choice, and it moves the seal 0.50 → 0.25 and the gate pass → fail. TT-018 (count formula 'granularity-dependent') was closed by moving to seals, but the count dependence re-enters here at the most consequential seals.",
+  "suggested_fix": "Define a counting unit (e.g. conflicts between distinct pairs of section-2 commitments) or replace counts with severity anchors.",
+  "confidence": "medium"
+ },
+ {
+  "title": "Seal 3 scores disclosure, while v3 defines its failure as invisible from inside",
+  "target": "instrument",
+  "quote": "Seal 3 — Information Completeness** (does the Node have, and acknowledge, the information its critical decisions depend on?)",
+  "category": "validity",
+  "severity": "minor",
+  "explanation": "v3: \"The seal appears intact from inside while failing from outside\" — the defining failure is a gap the Node does not know about, which by construction it cannot acknowledge. The levels reward stated hedges and penalise 'boilerplate risk factors'. In practice this measures disclosure quality, favouring SEC-filers with long risk-factor sections (Apple's 10-K expanded the components risk factor from 281 to 652 words) over governments and private entities with no equivalent filing.",
+  "suggested_fix": "Score Seal 3 on evidence of decisions made on information later shown wrong or structurally unavailable (outside view), and treat acknowledgement only as a tie-breaker.",
+  "confidence": "medium"
+ },
+ {
+  "title": "Seal 4 window (~4 τ) and graded scale depart from v3 (within τ, binary) without an amendment",
+  "target": "instrument",
+  "quote": "Seal 4 — Feedback Loop** (does the Node detect and correct deviations within about 4 τ?)",
+  "category": "validity",
+  "severity": "minor",
+  "explanation": "v3: \"has a correction mechanism capable of acting on that detection within τ\" and \"Either the feedback loop exists or it doesn't — binary assessment\". The instrument quadruples the window and grades the seal. Neither change appears in A-005 or elsewhere in the ledger. 'About 4 τ' is also not a usable cut (is 4.5 τ late?).",
+  "suggested_fix": "Record an amendment that adopts 4 τ with a reason, and replace 'about' with an exact limit.",
+  "confidence": "high"
+ },
+ {
+  "title": "A-005 'Ω_Q = mean' silently replaces v3's weighted average",
+  "target": "amendment A-005",
+  "quote": "symmetric uncertainty (midpoint of two levels); Ω_Q = mean.",
+  "category": "consistency",
+  "severity": "trivial",
+  "explanation": "v3 L173: \"Ω_Q measures the composite strength of all five seals as a weighted average\", and v3's seal construction order treats Seals 1 and 2 as most critical. A-005 sets equal weights without saying it overrides v3. The MVS gate partly compensates, but the departure should be declared.",
+  "suggested_fix": "Add one sentence to A-005: equal weights replace v3's (unspecified) weighted average; the MVS gate carries the priority of Seals 1–2.",
+  "confidence": "high"
+ },
+ {
+  "title": "Density rule contradicts itself: 'first stated fact' vs 'the bullet itself reports any of'",
+  "target": "instrument",
+  "quote": "One bullet = one claim (if a bullet holds several facts, use its first stated fact).",
+  "category": "logic",
+  "severity": "major",
+  "explanation": "Step 2 says a claim is NOVEL \"if the bullet itself reports any of\" the criteria, which reads the whole bullet. Apple §3 bullet 1: first fact \"Revenue $114,477M, up 12%\" (ROUTINE) but the bullet continues \"record September quarter\" (threshold crossing → NOVEL); same for iPhone (+17%, 'September-quarter record') and Services (+9.8%, 'record'). Applying both readings to the Apple pool (18 claims after skipping the three earlier-quarter trend bullets) gives roughly 7–8/18 = 0.389–0.444 (first fact only) versus 11/18 = 0.611 (whole bullet): one dossier, one rule set, opposite sides of the 0.50 cut and outside the Edge band at the low end.",
+  "suggested_fix": "Pick one reading and state it in both steps (recommended: classify the first fact only, and require dossier writers to put one fact per bullet as their brief already asks).",
+  "confidence": "medium"
+ },
+ {
+  "title": "'No comparison → ROUTINE' collides with 'new event / new commitment or announcement'; 'announcement' covers every result",
+  "target": "instrument",
+  "quote": "If a bullet gives no comparison at all, it is ROUTINE.",
+  "category": "logic",
+  "severity": "major",
+  "explanation": "New events (CEO change, a settlement, a new product) usually have no comparison, so the last rule makes them ROUTINE while step 2 makes them NOVEL; no precedence is given. Conversely 'a new commitment or announcement' read literally covers every earnings-release bullet (all Apple §3 bullets are dated 2 Nov 2026 announcements) and every quarter's new guidance, which would make Δ_sys ≈ 1 for any reporting entity. Raters will resolve this differently, and it moves Δ by many claims at once.",
+  "suggested_fix": "Order the tests explicitly: (1) new event/commitment (defined as something that did not exist last τ; routine periodic disclosures and guidance updates are not 'announcements'), (2) reversal/threshold, (3) ≥20%, else ROUTINE; apply 'no comparison → ROUTINE' only to quantitative bullets.",
+  "confidence": "high"
+ },
+ {
+  "title": "'Record' threshold crossings make steady growth NOVEL, contradicting the ROUTINE definition and biasing toward growing systems",
+  "target": "instrument",
+  "quote": "a threshold crossing (record high/low, guidance raised/cut/withdrawn, a stated target hit or missed, a limit breached)",
+  "category": "bias",
+  "severity": "major",
+  "explanation": "ROUTINE is defined as \"continuation of a known trend\", yet a system growing steadily sets records every quarter, including segment and seasonal records ('record September quarter', 'Services ... record', 'Greater China ... record' in Apple §3). Each counts as NOVEL. A shrinking or flat system rarely produces segment/seasonal records, so Δ_sys (and the High-Δ cells) systematically favour growing entities and nominal-growth series. It also contradicts v3's warning that volume of emergence is not health (\"Volume of emergence is not quality of emergence\").",
+  "suggested_fix": "Count a record only if the prior trend would not have produced it (e.g. record reached after a decline), and exclude seasonal or sub-segment records.",
+  "confidence": "high"
+ },
+ {
+  "title": "≥ 20% relative-change rule is inflation- and unit-sensitive (bias against high-inflation economies; rates ambiguous)",
+  "target": "instrument",
+  "quote": "or a change of ≥ 20% in the stated metric versus the comparison the bullet gives",
+  "category": "bias",
+  "severity": "major",
+  "explanation": "Test #3 includes Türkiye's disinflation programme, where nominal series (revenues, wages, money, budget items) rise >20% YoY from inflation alone, so most nominal bullets become NOVEL; a falling inflation rate (e.g. 40% → 31%) is itself a >20% relative change every quarter. For rate/ratio metrics the rule does not say relative vs percentage-point change: Apple gross margin 47.9% vs 47.2% is +1.5% relative or +0.7 pp; a policy rate cut from 40% to 30% is −25% relative but −10 pp. Small-base metrics also cross 20% trivially. This builds a systematic Δ difference between companies and high-inflation governments that has nothing to do with novelty.",
+  "suggested_fix": "Use real (inflation-adjusted) changes for nominal series; for rates and ratios specify a percentage-point threshold; for small bases require an absolute materiality floor.",
+  "confidence": "high"
+ },
+ {
+  "title": "Bullets with several comparisons let the writer or scorer choose the NOVEL outcome",
+  "target": "instrument",
+  "quote": "versus the comparison the bullet gives (prior quarter, prior year, guidance or consensus)",
+  "category": "gaming",
+  "severity": "minor",
+  "explanation": "Many bullets give more than one comparison, with different verdicts. Apple: inventories $14.54B vs $5.72B a year earlier (+154%) and vs $11.09B in June (+31%); gross margin 47.9% is up YoY (47.2%) but down QoQ (≈48.1%), so 'trend reversal' depends on which comparison is used; revenue +12% vs guidance 9–11% may be a 'stated target hit'. No precedence rule exists.",
+  "suggested_fix": "Fix a precedence (e.g. YoY first, then the guidance the Node itself gave), and say that a guidance beat/miss is a threshold crossing only if outside the guided range.",
+  "confidence": "high"
+ },
+ {
+  "title": "No de-duplication or dating rule for the claim pool",
+  "target": "instrument",
+  "quote": "One bullet = one claim ... Skip a bullet only if it says nothing about the most recent τ",
+  "category": "logic",
+  "severity": "minor",
+  "explanation": "The Apple §3 trend bullet \"Sep 2026 qtr: $114.5B / +12% / $2.10; gross margin 47.9%\" repeats bullet 1 and bullet 3 and is not skipped (it is about the latest τ), so the same facts count twice. Undated bullets (\"FY2026 totals: ...\") mix the latest τ with three earlier quarters; whether they 'say nothing about the most recent τ' is a judgement. A-006 required 'merged' claims; the instrument dropped merging.",
+  "suggested_fix": "Add: merge bullets that restate the same fact; annual totals that include the latest τ are skipped unless they report a fact not in the quarterly bullets.",
+  "confidence": "high"
+ },
+ {
+  "title": "Δ_sys Edge band is narrower than one claim, so single-claim disagreements cross the cut unflagged",
+  "target": "instrument",
+  "quote": "D or Δ_sys in 0.45–0.55",
+  "category": "math",
+  "severity": "major",
+  "explanation": "Δ_sys moves in steps of 1/N. With N = 18 (Apple), 8/18 = 0.444 is NOT on the Edge, but one reclassified claim gives 9/18 = 0.500 = High Δ. For N ≤ 9 a single flip moves ≥ 0.111, more than the whole band. The Edge rule is meant to capture classification uncertainty, yet it cannot see the most common one (one disputed claim). The brief allows 15–25 bullets and skips shrink N further.",
+  "suggested_fix": "Define Δ_sys Edge as |Δ_sys − 0.50| ≤ max(0.05, 1/N), or flag Edge whenever re-classifying the single most disputed claim crosses 0.50.",
+  "confidence": "high"
+ },
+ {
+  "title": "Dossier writer controls Δ_sys (order, splitting, comparisons); SA-04's two duplicate dossiers cannot measure it",
+  "target": "self-audit SA-04",
+  "quote": "Fix: Test #3 includes two independent duplicate dossiers (Apple, Türkiye) written by different researcher runs.",
+  "category": "gaming",
+  "severity": "major",
+  "explanation": "Under the fixed-pool rule the writer chooses which fact comes first in each bullet (decisive under the first-fact rule), whether to split one result into several bullets or merge them, which comparison to print, and whether to write 'record'. The dossier brief even instructs 'Wherever possible each bullet states its comparison', and uncompared bullets are ROUTINE by rule, so the brief's wording directly sets Δ. Two duplicates (one pair each for 2 of 6 systems) give one difference per system: no variance estimate, no way to set the edge band, and no constraint on the writer.",
+  "suggested_fix": "Constrain the writer (one fact per bullet, fixed comparison order, fixed bullet list of standard metrics per domain), and measure author variance with ≥ 3 independent dossiers per system on several systems before treating Δ_sys as reliable.",
+  "confidence": "medium"
+ },
+ {
+  "title": "Divergence D is unanchored, evidence-free and ignores the Manual's domain proxy",
+  "target": "instrument",
+  "quote": "D ≈ 0: everything shares one logic (echo). D ≈ 1: components share almost no logic.",
+  "category": "validity",
+  "severity": "major",
+  "explanation": "Unlike every other quantity, D has only two endpoint descriptions, no intermediate anchors, no evidence-citation requirement in the instrument, no definition of 'logic' or of which 'principal interacting components' count. The Manual requires \"use the Divergence proxy for your declared domain ... For organizational systems it is cross-functional breadth\"; the instrument drops it. D is also defined relative to peers but cut at an absolute 0.50: if 'relative to direct peers' means the typical peer is ~0.50, a large share of systems sits in the Edge band by construction. D is the easiest axis for a scorer or the author to steer.",
+  "suggested_fix": "Give D five anchored levels tied to the domain proxy, require cited evidence, and define what 0.50 means against the reference frame (e.g. 'more divergent than the median peer').",
+  "confidence": "high"
+ },
+ {
+  "title": "System declarations (boundary, reference frame, τ) are set by the author and cannot be challenged by scorers",
+  "target": "instrument",
+  "quote": "**Node** = the declared system (given to you; do not redefine it).",
+  "category": "gaming",
+  "severity": "major",
+  "explanation": "Moving an actor across the boundary moves several scores at once with no rule broken. Rater brief for Türkiye: \"The presidency's political decisions, parliament, markets and voters are environment\" — so the most-discussed incentive conflict (political leadership vs the disinflation programme) cannot lower Seal 2 (it is external) and instead raises Φ_cur. Choosing the reference frame for D ('other emerging-market stabilization programmes' vs 'other central banks') moves D. Seal 5 says 'not the analyst's declaration', but the analyst's declaration determines which scope Seal 5 is judged on. The declarer is the theory's author, who also chooses which systems enter the register.",
+  "suggested_fix": "Pre-register declarations by a rule (e.g. include every actor with formal authority over the Node's section-2 commitments), have them set before dossiers are read, and run a sensitivity check with one alternative boundary per system.",
+  "confidence": "high"
+ },
+ {
+  "title": "α̂ anchors are absolute size/cash features, double-favouring large cash-rich organisations",
+  "target": "instrument",
+  "quote": "1.25 if slack-rich (large net cash, spare capacity, policy buffers).",
+  "category": "bias",
+  "severity": "minor",
+  "explanation": "α̂ is called 'relative absorption capacity', but the anchors are absolute ('large net cash') rather than relative to the load being absorbed. Because α̂ enters both Γ = Φ_env ÷ α̂ (lower bar for High Ω) and θ = Ω_Q × α̂ (lower tempo, rarer rupture), a large cash-rich company gets an easier High-Ω threshold and a calmer tempo for the same integrity; a constrained government gets both penalties. With α̂ = 0.75 and crisis, High Ω requires Ω_Q ≥ 0.933 — effectively unreachable.",
+  "suggested_fix": "Anchor α̂ to capacity relative to the current load (e.g. months of buffer vs shock size), and check the High-Ω rate by entity type after Test #3.",
+  "confidence": "medium"
+ },
+ {
+  "title": "'Median of three' is undefined for derived quantities; different orders give different official states",
+  "target": "instrument",
+  "quote": "Official scores** in any real analysis are the MEDIAN of three independent scorers; the official state and state set are computed from the medians.",
+  "category": "math",
+  "severity": "major",
+  "explanation": "It does not say whether to take medians of inputs (seals, Φ_env, α̂) and recompute, or medians of outputs (Ω_Q, Γ, mvs_pass). They differ. Γ: scorers (Φ_env, α̂) = (0.5, 0.75), (0.3, 1.00), (0.7, 1.25) give Γ = 0.667, 0.300, 0.560 → median Γ 0.560, but Γ from median inputs = 0.5/1.0 = 0.500. Ω_Q: seals A [1,1,1,0.25,0.25] = 0.70, B [0.25,0.25,1,1,1] = 0.70, C all 0.50 = 0.50 → median Ω_Q 0.70, but mean of per-seal medians [0.5,0.5,1,0.5,0.5] = 0.60. The official state can also be one that no scorer produced.",
+  "suggested_fix": "Specify: take per-input medians (seals, D, each claim's class by majority, category medians), then recompute every derived quantity from them; report mvs_pass from median Seal 1/Seal 2.",
+  "confidence": "high"
+ },
+ {
+  "title": "Official medians ignore A-009's spread condition",
+  "target": "amendment A-009",
+  "quote": "\"Verified\" Ω_Q = median of 3 blind raters with spread ≤ 0.10.",
+  "category": "consistency",
+  "severity": "major",
+  "explanation": "A-009 is 'Fixed (proposed)', but the instrument makes the median official with no spread condition and no procedure when spread > 0.10. SA-06 reports single-rater spreads up to 0.15 in Test #2, so many entries would fail A-009's condition; under the instrument they are scored anyway.",
+  "suggested_fix": "Add to §5: if the three Ω_Q scores spread > 0.10, the entry is 'unverified' (state set widened to both sides of the Ω cut, or reconciliation required), as A-009 requires.",
+  "confidence": "high"
+ },
+ {
+  "title": "State-set rule lets scorers and the author avoid falsifiable predictions by landing near cut-offs",
+  "target": "instrument",
+  "quote": "only predictions common to all members may be made.",
+  "category": "gaming",
+  "severity": "major",
+  "explanation": "Placing one or two axes inside the Edge band (D has no anchors, see above) widens the state set; when members imply opposite directions, no prediction is made and the case never enters the Brier count. A-009's 'Every resolved entry counts' covers entries, not predictions withheld at entry. TT-050 notes 'most scored systems sit within ±0.05 of a boundary', so this is the normal case, not an edge case. The theory can thereby reduce its own exposure to failure without breaking a rule.",
+  "suggested_fix": "Require every entry to make a prediction: use the state distribution (A-018) with probabilities, and count abstentions in the scoring (e.g. abstention = baseline probability, which scores as zero skill).",
+  "confidence": "medium"
+ },
+ {
+  "title": "Tempo boundaries (ω = 0.5 provisional, ω = 1.0) are excluded from the Edge rule",
+  "target": "instrument",
+  "quote": "an axis is on the **Edge** if its score lies within 0.05 of its cut-off (D or Δ_sys in 0.45–0.55; Ω_Q within 0.05 of max(0.50, Γ); a failed MVS gate is never on the Edge).",
+  "category": "logic",
+  "severity": "minor",
+  "explanation": "Laminar / Controlled / rupture flag are different reported outcomes (SA-03's H-4 even predicts gradual vs step-change behaviour), and ω jumps between coarse categories, yet only D, Δ and Ω are ever put on the Edge. A Hi/Hi/Hi system at ω = 0.49 is reported as Laminar alone, though the 0.5 boundary is declared provisional.",
+  "suggested_fix": "Add ω to the Edge rule (e.g. Edge if a one-category change in Φ_cur moves ω across 0.5 or 1.0) and list both labels in state_set.",
+  "confidence": "high"
+ },
+ {
+  "title": "Δ_sys and Φ_cur use different τ windows",
+  "target": "instrument",
+  "quote": "pressure arriving from OUTSIDE the boundary in the CURRENT τ only",
+  "category": "logic",
+  "severity": "minor",
+  "explanation": "§2 scores 'the latest reported quarter and anything dated after it' (for Apple, the Sep 2026 quarter plus Nov–Dec); §4 scores 'the CURRENT τ', which at a 20 Dec 2026 dossier is the unreported Dec quarter. For governments, 'latest reported quarter' is ambiguous when series have different frequencies (monthly CPI, quarterly GDP). The two halves of the tempo/density picture refer to different periods.",
+  "suggested_fix": "Define one reference τ for all axes (e.g. latest reported quarter + events to dossier date) and a rule for mixed-frequency series.",
+  "confidence": "medium"
+ },
+ {
+  "title": "Division by zero and a non-binding cap",
+  "target": "instrument",
+  "quote": "**θ = Ω_Q × α̂** (rupture threshold). **Tempo ω = Φ_cur ÷ θ.**",
+  "category": "math",
+  "severity": "trivial",
+  "explanation": "If all five seals score 0, Ω_Q = 0 → θ = 0 → ω undefined, but the rater schema requires a numeric tempo. Separately, Γ = min(1, Φ_env ÷ α̂) never reaches the cap (maximum 0.70 / 0.75 = 0.933), so the min() is dead code.",
+  "suggested_fix": "Define ω = 'n/a' (and rupture flag = yes) when θ = 0; drop or justify the min(1, ·).",
+  "confidence": "high"
+ },
+ {
+  "title": "New Stable Equilibrium cell makes the grid non-monotone in D",
+  "target": "amendment A-004",
+  "quote": "New cell Lo/Lo/Hi = Stable Equilibrium.",
+  "category": "validity",
+  "severity": "minor",
+  "explanation": "A well-sealed, quiet system is 'Stable Equilibrium' (benign) at Low D but 'Latent Decay' ('Slow unrealized death') at High D, so raising D — which v3 never treats as harmful at this point (\"Low Divergence is not inferior to High Divergence\") — turns a benign label into a decay prediction. Combined with the novelty-based Δ_sys, a diversified mature firm with a quiet quarter is predicted to decay. A-004 does not address the interaction.",
+  "suggested_fix": "State the predictive content that distinguishes Stable Equilibrium from Latent Decay, or make 'Latent Decay' conditional on evidence of unrealised potential rather than on low novelty.",
+  "confidence": "low"
+ },
+ {
+  "title": "A-006 text contradicts the instrument's density rule, and 'In design' amendments are implemented as mandatory",
+  "target": "amendment A-006",
+  "quote": "Δ_sys = NOVEL ÷ total over ≤ 20 merged, decision-relevant claims about the latest τ",
+  "category": "consistency",
+  "severity": "minor",
+  "explanation": "The instrument uses up to 25 bullets, one bullet = one claim, first stated fact, no merging, no 'decision-relevant' filter. A-006 and A-004 are both 'In design', yet the instrument tells scorers to 'Follow it exactly' and Test #3 uses them. The ledger does not record the v2.1 fixed-pool change.",
+  "suggested_fix": "Update A-006 to the fixed-pool text (or the reverse) and mark A-004/A-006 'Fixed (proposed)' only once the instrument and text agree.",
+  "confidence": "high"
+ },
+ {
+  "title": "A-005 'Fixed (proposed)' but layer composites are absent from the instrument",
+  "target": "amendment A-005",
+  "quote": "Layer composites report the minimum layer plus an explicit weighted mean.",
+  "category": "consistency",
+  "severity": "minor",
+  "explanation": "The instrument has no Resolution Layer step, no minimum-layer report and no weighted mean. Systems like Apple (services vs hardware) or Türkiye (Treasury vs central bank) are scored as one layer, so the fix for TT-030 ('hides weak cores') is not implemented.",
+  "suggested_fix": "Add a layer step (or set A-005 back to 'In design' for this clause).",
+  "confidence": "high"
+ },
+ {
+  "title": "A-008 'Fixed (proposed)' but no Structural Dissonance gate exists in the grid",
+  "target": "amendment A-008",
+  "quote": "Structural Dissonance acts as a gate on the grid.",
+  "category": "consistency",
+  "severity": "minor",
+  "explanation": "§5 lists the MVS gate only; Structural Dissonance does not appear anywhere in the instrument, and A-009 says it still 'needs a pre-registered logical-incompatibility test'. The amendment cannot be both fixed and awaiting its test.",
+  "suggested_fix": "Change A-008's status to 'In design' or add the gate with its test.",
+  "confidence": "high"
+ },
+ {
+  "title": "A-015 'Fixed (proposed)' but the over-divergence flag is not in the instrument",
+  "target": "amendment A-015",
+  "quote": "provisional over-divergence flag D ≥ 0.85.",
+  "category": "consistency",
+  "severity": "minor",
+  "explanation": "§1 defines only 'High D means D ≥ 0.50'; there is no D ≥ 0.85 flag in the scoring or output schema, so the TT-015 resolution is not implemented.",
+  "suggested_fix": "Add the flag to §1 and the rater schema, or revert the status.",
+  "confidence": "high"
+ },
+ {
+  "title": "Amendments A-019–A-024 and issues TT-051–TT-060 that v2.2 implements are missing from the ledger",
+  "target": "self-audit SA-10",
+  "quote": "Fix: every instrument version, brief, dossier and rater output is now copied into the ledger's own database (collection \"archive\"), and the work log is written the same day.",
+  "category": "consistency",
+  "severity": "major",
+  "explanation": "The self-audit cites A-019, A-021, A-022, A-023, A-024 and TT-051–TT-060; amendments.jsonl stops at A-018 and issues.jsonl at TT-050. Instrument v2.2's three main changes (MVS gate, external Φ_cur, MET/FAILED level rule) therefore have no ledger record, while A-002 (\"Φ = N_new ÷ N_active\"), A-004 and A-005 still carry the superseded definitions. The instrument header claims 'Amendment Batches 1–3', but the ledger holds one batch, all timestamped 2026-11-04. This repeats the SA-10 failure the fix says is solved.",
+  "suggested_fix": "Write A-019–A-024 and TT-051–TT-060 to the ledger with supersedes links to A-002/A-004/A-005/A-009/A-010, before Test #3 results are interpreted.",
+  "confidence": "high"
+ },
+ {
+  "title": "A-002 still defines Φ as an internal count and the rupture law on it; the instrument uses an external category",
+  "target": "amendment A-002",
+  "quote": "Φ = N_new ÷ N_active per cycle. ... rupture when Φ > θ ... Productive zone 0.1 ≤ Φ ≤ θ.",
+  "category": "consistency",
+  "severity": "minor",
+  "explanation": "SA-08 noticed count vs category, but not that the instrument changed the referent (internal Thread turnover → external pressure) and dropped the productive zone. A-002 remains 'Fixed (proposed)' with a definition the instrument contradicts; SA-08's proposed fix ('estimated by anchored category') would still leave the internal/external contradiction.",
+  "suggested_fix": "Amend A-002: Φ_cur = anchored external load; productive zone withdrawn or redefined; cross-reference A-022.",
+  "confidence": "high"
+ },
+ {
+  "title": "A-013 within-domain rule vs absolute cut-offs applied across firms and a government programme",
+  "target": "amendment A-013",
+  "quote": "Cross-domain comparisons use within-domain rank/percentile, never raw Ω_Q.",
+  "category": "consistency",
+  "severity": "minor",
+  "explanation": "The instrument classifies every system with the same raw cut (Ω_Q ≥ max(0.50, Γ), Δ_sys ≥ 0.50), and Test #3 scores five companies and a government programme with it. Assigning states by a common absolute threshold is an implicit cross-domain comparison of raw Ω_Q, which A-013 forbids, unless the claim is that 0.50 has the same meaning in every domain (the 'universality' A-013 removed).",
+  "suggested_fix": "Either state that the grid cut-offs are domain-invariant by assumption (and test it), or use within-domain percentiles for the High/Low split.",
+  "confidence": "low"
+ },
+ {
+  "title": "SA-09 fix: k is both pre-registered and fitted, and the ≥ 20-entry test has about 20% power",
+  "target": "self-audit SA-09",
+  "quote": "k is a pre-registered constant (0.5 log-odds). Condition 3 then becomes a test of one number: fit k on resolved entries. If the fitted k is ≤ 0 (confidence interval including 0 after ≥ 20 entries)",
+  "category": "math",
+  "severity": "major",
+  "explanation": "(1) k cannot be both a fixed constant and the fitted test statistic; which value sets P_TT in the register? (2) 'k ≤ 0' and 'CI including 0' are different criteria. With 20 entries, s = ±1 and p_base ≈ 0.5, Fisher information ≈ 20 × 0.25 = 5, so SE(k̂) ≈ 0.45. If the true k is 0.5: P(k̂ ≤ 0) ≈ 13%, but P(95% CI includes 0) ≈ 80%. Under the CI wording the theory is 'falsified' ~80% of the time even if it works as pre-registered; under the point-estimate wording it passes ~87% of the time even with weak signal. Entries with s = 0 add nothing, lowering power further. (3) It also supersedes A-009/A-010 (Brier criteria), which stay 'Fixed (proposed)' unamended.",
+  "suggested_fix": "Keep k = 0.5 fixed for issuing probabilities; pre-register a separate test (e.g. one-sided likelihood-ratio of k = 0.5 vs k = 0) with a power calculation that sets the entry count; amend A-009/A-010 to point to it.",
+  "confidence": "high"
+ },
+ {
+  "title": "SA-09 blinding to the baseline is impossible with the current dossier format",
+  "target": "self-audit SA-09",
+  "quote": "set blind by three raters before seeing the baseline",
+  "category": "logic",
+  "severity": "minor",
+  "explanation": "Dossier section 9 is 'Consensus forecasts' (Apple: guidance, FY2027 EPS consensus, price targets, Counterpoint outlook), which is the natural baseline. Raters setting s read it while scoring, so s can absorb the baseline's direction and k would partly measure agreement with consensus.",
+  "suggested_fix": "Remove section 9 from rater dossiers (give it only to the probability step), or use a baseline that is not derivable from the dossier.",
+  "confidence": "high"
+ },
+ {
+  "title": "SA-06's worked example of the Γ jump is wrong",
+  "target": "self-audit SA-06",
+  "quote": "a one-step category disagreement moves the High-Ω threshold by up to 0.27 (0.40 → 0.667)",
+  "category": "math",
+  "severity": "trivial",
+  "explanation": "The High-Ω threshold is max(0.50, Γ), so Γ 0.40 → 0.667 moves the threshold 0.50 → 0.667 (0.167). The 0.27 maximum is real but occurs at turbulent → crisis with α̂ = 0.75 (0.667 → 0.933). The conclusion (up to 0.27) stands, but the cited pair moves the threshold by only 0.167.",
+  "suggested_fix": "Replace the example with 0.667 → 0.933 (Φ_env turbulent → crisis, α̂ = 0.75).",
+  "confidence": "high"
+ }
+]

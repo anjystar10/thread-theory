@@ -1,0 +1,337 @@
+{
+ "official": {
+  "altria": {
+   "D": 0.3,
+   "Delta": 0.3,
+   "phi": 0.15,
+   "n_claims": 20,
+   "seals": {
+    "s1": 0.25,
+    "s2": 0.75,
+    "s3": 0.5,
+    "s4": 0.5,
+    "s5": 0.75
+   },
+   "omega_q": 0.55,
+   "omega_spread": 0.15,
+   "gamma": 0.3,
+   "gate": false,
+   "hiO": false,
+   "theta": 0.49,
+   "rupture": false,
+   "state": "Baseline Decay",
+   "state_set": [
+    "Baseline Decay"
+   ],
+   "edges": []
+  },
+  "conedison": {
+   "D": 0.15,
+   "Delta": 0.5,
+   "phi": 0.0,
+   "n_claims": 14,
+   "seals": {
+    "s1": 0.5,
+    "s2": 1.0,
+    "s3": 0.5,
+    "s4": 0.5,
+    "s5": 0.75
+   },
+   "omega_q": 0.65,
+   "omega_spread": 0.1,
+   "gamma": 0.3,
+   "gate": true,
+   "hiO": true,
+   "theta": 0.65,
+   "rupture": false,
+   "state": "Optimized Stagnation",
+   "state_set": [
+    "Optimized Stagnation",
+    "Stable Equilibrium"
+   ],
+   "edges": [
+    "Delta"
+   ]
+  },
+  "rivian": {
+   "D": 0.55,
+   "Delta": 0.65,
+   "phi": 0.812,
+   "n_claims": 16,
+   "seals": {
+    "s1": 0.5,
+    "s2": 0.75,
+    "s3": 0.5,
+    "s4": 0.75,
+    "s5": 0.5
+   },
+   "omega_q": 0.6,
+   "omega_spread": 0.0,
+   "gamma": 0.667,
+   "gate": true,
+   "hiO": false,
+   "theta": 0.45,
+   "rupture": true,
+   "state": "Novel Outcome",
+   "state_set": [
+    "Entropic Dissolution",
+    "Novel Outcome"
+   ],
+   "edges": [
+    "D"
+   ]
+  },
+  "boj": {
+   "D": 0.55,
+   "Delta": 0.5,
+   "phi": 0.182,
+   "n_claims": 11,
+   "seals": {
+    "s1": 0.75,
+    "s2": 0.5,
+    "s3": 0.5,
+    "s4": 0.5,
+    "s5": 0.75
+   },
+   "omega_q": 0.6,
+   "omega_spread": 0.0,
+   "gamma": 0.5,
+   "gate": true,
+   "hiO": true,
+   "theta": 0.6,
+   "rupture": false,
+   "state": "Emergent",
+   "state_set": [
+    "Emergent",
+    "Latent Decay",
+    "Optimized Stagnation",
+    "Stable Equilibrium"
+   ],
+   "edges": [
+    "D",
+    "Delta"
+   ]
+  },
+  "wbd": {
+   "D": 0.6,
+   "Delta": 0.45,
+   "phi": 0.571,
+   "n_claims": 14,
+   "seals": {
+    "s1": 0.625,
+    "s2": 0.5,
+    "s3": 0.75,
+    "s4": 0.25,
+    "s5": 0.25
+   },
+   "omega_q": 0.475,
+   "omega_spread": 0.075,
+   "gamma": 0.5,
+   "gate": true,
+   "hiO": false,
+   "theta": 0.475,
+   "rupture": true,
+   "state": "Spark Without Fuel",
+   "state_set": [
+    "Emergent",
+    "Latent Decay",
+    "Novel Outcome",
+    "Spark Without Fuel"
+   ],
+   "edges": [
+    "Delta",
+    "Omega"
+   ]
+  },
+  "unilever": {
+   "D": 0.3,
+   "Delta": 0.45,
+   "phi": null,
+   "n_claims": 7,
+   "seals": {
+    "s1": 0.75,
+    "s2": 0.75,
+    "s3": 0.75,
+    "s4": 0.5,
+    "s5": 0.75
+   },
+   "omega_q": 0.7,
+   "omega_spread": 0.1,
+   "gamma": 0.24,
+   "gate": true,
+   "hiO": true,
+   "theta": 0.875,
+   "rupture": null,
+   "state": "Stable Equilibrium",
+   "state_set": [
+    "Optimized Stagnation",
+    "Stable Equilibrium"
+   ],
+   "edges": [
+    "Delta"
+   ]
+  }
+ },
+ "writer": {
+  "altria": {
+   "a": {
+    "D": 0.3,
+    "Delta": 0.3,
+    "phi": 0.15,
+    "n_claims": 20,
+    "seals": {
+     "s1": 0.25,
+     "s2": 0.75,
+     "s3": 0.5,
+     "s4": 0.5,
+     "s5": 0.75
+    },
+    "omega_q": 0.55,
+    "omega_spread": 0.15,
+    "gamma": 0.3,
+    "gate": false,
+    "hiO": false,
+    "theta": 0.49,
+    "rupture": false,
+    "state": "Baseline Decay",
+    "state_set": [
+     "Baseline Decay"
+    ],
+    "edges": []
+   },
+   "b": {
+    "D": 0.3,
+    "Delta": 0.35,
+    "phi": 0.053,
+    "n_claims": 19,
+    "seals": {
+     "s1": 0.5,
+     "s2": 0.75,
+     "s3": 0.375,
+     "s4": 0.5,
+     "s5": 0.75
+    },
+    "omega_q": 0.575,
+    "omega_spread": 0.075,
+    "gamma": 0.3,
+    "gate": true,
+    "hiO": true,
+    "theta": 0.575,
+    "rupture": false,
+    "state": "Stable Equilibrium",
+    "state_set": [
+     "Stable Equilibrium"
+    ],
+    "edges": []
+   },
+   "c": {
+    "D": 0.3,
+    "Delta": 0.3,
+    "phi": 0.04,
+    "n_claims": 25,
+    "seals": {
+     "s1": 0.75,
+     "s2": 1.0,
+     "s3": 0.5,
+     "s4": 0.5,
+     "s5": 0.5
+    },
+    "omega_q": 0.65,
+    "omega_spread": 0.1,
+    "gamma": 0.3,
+    "gate": true,
+    "hiO": true,
+    "theta": 0.65,
+    "rupture": false,
+    "state": "Stable Equilibrium",
+    "state_set": [
+     "Stable Equilibrium"
+    ],
+    "edges": []
+   }
+  },
+  "conedison": {
+   "a": {
+    "D": 0.15,
+    "Delta": 0.5,
+    "phi": 0.0,
+    "n_claims": 14,
+    "seals": {
+     "s1": 0.5,
+     "s2": 1.0,
+     "s3": 0.5,
+     "s4": 0.5,
+     "s5": 0.75
+    },
+    "omega_q": 0.65,
+    "omega_spread": 0.1,
+    "gamma": 0.3,
+    "gate": true,
+    "hiO": true,
+    "theta": 0.65,
+    "rupture": false,
+    "state": "Optimized Stagnation",
+    "state_set": [
+     "Optimized Stagnation",
+     "Stable Equilibrium"
+    ],
+    "edges": [
+     "Delta"
+    ]
+   },
+   "b": {
+    "D": 0.2,
+    "Delta": 0.4,
+    "phi": null,
+    "n_claims": 7,
+    "seals": {
+     "s1": 0.5,
+     "s2": 0.75,
+     "s3": 0.625,
+     "s4": 0.5,
+     "s5": 0.75
+    },
+    "omega_q": 0.625,
+    "omega_spread": 0.075,
+    "gamma": 0.5,
+    "gate": true,
+    "hiO": true,
+    "theta": 0.625,
+    "rupture": null,
+    "state": "Stable Equilibrium",
+    "state_set": [
+     "Stable Equilibrium"
+    ],
+    "edges": []
+   },
+   "c": {
+    "D": 0.2,
+    "Delta": 0.45,
+    "phi": 0.083,
+    "n_claims": 12,
+    "seals": {
+     "s1": 0.5,
+     "s2": 0.75,
+     "s3": 0.5,
+     "s4": 0.5,
+     "s5": 0.75
+    },
+    "omega_q": 0.6,
+    "omega_spread": 0.05,
+    "gamma": 0.5,
+    "gate": true,
+    "hiO": true,
+    "theta": 0.6,
+    "rupture": false,
+    "state": "Stable Equilibrium",
+    "state_set": [
+     "Optimized Stagnation",
+     "Stable Equilibrium"
+    ],
+    "edges": [
+     "Delta"
+    ]
+   }
+  }
+ }
+}
